@@ -8,4 +8,12 @@ dependencies = [
     "matplotlib>=3.10.7",
     "pandas>=2.3.3",
     "requests>=2.32.5",
+    "ndbc-buoy @ git+https://github.com/cmanna75/ndbc_buoy.git",
+    "erddapy>=2.3.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.1.0",
+    "jupyter>=1.1.1",
 ]
