@@ -1,8 +1,9 @@
+"""Fetch historical NOAA wave heights for the Powder Buoy."""
+
 from pathlib import Path
 
 import pandas as pd
 from erddapy import ERDDAP
-
 
 SERVER = "https://coastwatch.pfeg.noaa.gov/erddap"
 DATASET_ID = "cwwcNDBCMet"
@@ -11,6 +12,7 @@ OUT_CSV = Path("data/powder_buoy_51101_wave_height.csv")
 
 
 def main() -> int:
+    """Download significant wave heights and save a timestamped CSV."""
     erddap = ERDDAP(server=SERVER, protocol="tabledap", response="csvp")
     erddap.dataset_id = DATASET_ID
     erddap.variables = ["time", "WVHT"]
@@ -19,8 +21,10 @@ def main() -> int:
     # NOAA's dataset combines the historical archive and recent observations.
     # The csvp header includes units, so the first row after it is data.
     waves = erddap.to_pandas(response="csvp", requests_kwargs={"timeout": 60.0})
-    waves = waves[["time (UTC)", "WVHT (m)"]].dropna().rename(
-        columns={"WVHT (m)": "sea_surface_wave_significant_height (m)"}
+    waves = (
+        waves[["time (UTC)", "WVHT (m)"]]
+        .dropna()
+        .rename(columns={"WVHT (m)": "sea_surface_wave_significant_height (m)"})
     )
     if waves.empty:
         raise RuntimeError(f"NOAA returned no wave heights for station {STATION}.")

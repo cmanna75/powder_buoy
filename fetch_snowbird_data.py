@@ -1,8 +1,9 @@
+"""Fetch historical daily observations for Snowbird SNOTEL."""
+
 from pathlib import Path
 
 import pandas as pd
 import requests
-
 
 BASE_URL = "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data"
 OUT_CSV = Path("data/snowbird_snotel_full.csv")
@@ -21,6 +22,7 @@ PARAMS = {
 
 
 def main() -> None:
+    """Download daily observations and write one row per date."""
     response = requests.get(BASE_URL, params=PARAMS, timeout=(10, 60))
     response.raise_for_status()
 

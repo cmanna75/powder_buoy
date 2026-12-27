@@ -1,2 +1,4 @@
 scratch.py
 data
+.venv/
+.tools/

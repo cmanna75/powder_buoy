@@ -1,0 +1,50 @@
+---
+title: "Wasatch Wave Watch Data Dictionary"
+bibliography: references.bib
+format:
+  html:
+    toc: true
+jupyter: python3
+execute:
+  daemon: false
+---
+
+This dictionary distinguishes fields exported by the current fetchers from proposed research fields. Data from NOAA station `51101` and USDA Snowbird `766:UT:SNTL` are the starting point [@ndbcWaveCalc; @nrcsSnowbird].
+
+## Current observations
+
+| CSV field | Source | Unit or type | Meaning and validation |
+| --- | --- | --- | --- |
+| `time (UTC)` | NOAA CoastWatch ERDDAP | UTC timestamp | Buoy observation time. Record retrieval or publication time separately when available. |
+| `sea_surface_wave_significant_height (m)` | NOAA `WVHT` | m | Total significant wave height. Eligible values are finite and nonnegative. |
+| `date` | USDA AWDB daily record | Calendar date | Snowbird's daily label. Verify the native observation interval and clock convention before joining to UTC. |
+| `prec_water_year_inches` | USDA `PREC` | in of water | Running water-year precipitation counter. A blank value is missing. Counter changes require interval, quality, and reset checks. |
+| `SNWD` | USDA `SNWD` | in | Observed snow depth. Retain gaps and identify changes in observing practice. |
+| `WTEQ` | USDA `WTEQ` | in of water | Snow water equivalent. Retain gaps and source quality flags when available. |
+
+## Planned Phase 1 fields
+
+| Field | Unit or type | Contract | Method |
+| --- | --- | --- | --- |
+| `precipitation_increment_inches` | in of water | Amount over a verified source interval. A missing or unresolved amount stays missing. | `MET-001` |
+| `storm_event` | Nullable binary | Threshold indicator for a complete target window. An incomplete window has a missing label. | `MET-001` |
+| `wave_height_change_m` | m | Difference of two eligible trailing wave-height summaries. Can be positive or negative. | `MET-002` |
+| `buoy_pop` | Nullable binary | Episode onset detected using eligible observations available at issuance. Missing when coverage is insufficient. | `MET-002` |
+| `forecast_probability` | Dimensionless | Probability in `[0, 1]` for a named target and lead. Store issue time, valid interval, and model version with each value. | `MET-004` |
+
+## Unit check
+
+The proposed `MET-001` event threshold is 0.25 inches of liquid-equivalent precipitation. This executable example converts it to millimetres of water without using observations.
+
+```{python}
+from pint import UnitRegistry
+
+units = UnitRegistry()
+threshold = 0.25 * units.inch
+print(f"{threshold.magnitude:.2f} in = {threshold.to('millimeter').magnitude:.2f} mm")
+```
+
+## References
+
+::: {#refs}
+:::

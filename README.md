@@ -1,5 +1,15 @@
 # Powder Buoy
 
+See the [Wasatch Wave Watch roadmap](docs/research_plan.md) for the Powder Buoy
+research, Wasatch snowfall forecasting, live storm tracking, Raspberry Pi
+deployment, and the website and alerts.
+
+For scientific review, start with the [review guide](docs/scientific_review.md)
+and use the [Phase 1 methods protocol](docs/scientific_protocol.md) for equations,
+assumptions, and the planned validation.
+See the [research directory](research/README.md) for tool setup, the data
+dictionary, citations, and the hypothesis, method, and experiment records.
+
 Run either script from the repository root. Each script creates `data/` as needed.
 
 ```sh
