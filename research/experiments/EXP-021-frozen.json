@@ -1,0 +1,26 @@
+{
+  "frozen_at": "2026-12-28T14:25:53.148396+00:00",
+  "hashes": {
+    "research/experiments/EXP-021-design.md": "cfbfcbbf26ee93dd14a3d30caa9956c446ba7ab21d46d010cf456b35d9c8a6e8",
+    "src/exp021/__init__.py": "05e3b13c39811f406e99d011f256f992604c42a74a379e3104e968b23674b9a2",
+    "src/exp021/features.py": "b086c70adb818bbe2664d091e984f071ff1c76d8dec89d3d4c0d71abd1b5146d",
+    "src/exp021/run.py": "a85f742ef4f627e9c31ee5dae6f4dd1f5e832fda2b8feefa943893ff12c88e28",
+    "src/exp020/model.py": "5ff2b2b6f1c7978ad0cf00ae78b4a1d3c4f84f34cd5ffb7287359a4253321c15",
+    "src/exp020/data.py": "b45cfd14a74117c229ea31da14b2a591a6eeefed3185572aaf7d9b64c33ff355",
+    "src/exp002/data.py": "cfbb7964e2b783ae8b28bfc2a3642f1f04a7bbfd14f8fd0163bcde830f8b4c8a",
+    "data/exp021/raw/nino_weekly.txt": "f301f5ed6960aa3b9a42bdf48756fc74102bc078389d6a1716d0d582dff0f395",
+    "data/exp021/raw/rmm.txt": "fd5d4ecca7619be199d474b81738809bc0b6e43afd7b293359bdcdd23a155858",
+    "data/exp020/raw/snotel_daily.json": "bdcf62a32a87e73833c5bd362e2843e674a4feffc959f76bb2769e7e994392b3",
+    "data/phase1/raw/2026-12-27/noaa_46001.csv": "d601056396e7d4519de91a11c504a67fc091771cd187c9a0c81f1b061ce3fbc6",
+    "data/phase1/raw/2026-12-27/noaa_46005.csv": "c47c5d19ac6f0a4e7c013b1d45241534371bc51acba2d9f8d9e0745b4bb1abb1",
+    "data/phase1/raw/2026-12-27/noaa_46050.csv": "6222c1d239f30069c6a1eec557656aff98a1637334596e48870f9d50dede46c6",
+    "data/phase1/raw/2026-12-27/noaa_46059.csv": "28f69b27929f9796c446979c15610d7406dc667fe06ed484a04e51441f28c70f",
+    "data/phase1/raw/2026-12-27/noaa_51001.csv": "5e7952ead4b3c26f81c8130fc9325d0f6e1be49ba76e3f75c7de7993148945dc",
+    "data/phase1/raw/2026-12-27/noaa_51101.csv": "086bea62cd1356ad4a43963cfa5406e36fc54db086d4c84d87a6005d9852ccc1",
+    "data/exp002/raw/noaa_46001_pre2007.csv": "763205fce803245f6024a822a1742d3c3f37a518c9345a78c1f020fd5892d2f9",
+    "data/exp002/raw/noaa_46005_pre2007.csv": "29f699b5606b32a95c49944e3ee945e1275fced3c22ce59332a7318e66ecb3e6",
+    "data/exp002/raw/noaa_46050_pre2007.csv": "0ae55752bbe4ccdf25596e3b240943894a59e9cf4c88806927e942950bca15b8",
+    "data/exp002/raw/noaa_46059_pre2007.csv": "86f9bd0406557c7f7d8eba8e4e3b1e39e6f066c487a27eed47e5602e0202ae95",
+    "data/exp002/raw/noaa_51001_pre2007.csv": "36ecc78808351751f4122c2406f0ce5f59387c715951f82bd4e1c5648fc43f10"
+  }
+}
