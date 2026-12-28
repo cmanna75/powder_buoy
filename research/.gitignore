@@ -1,3 +1,5 @@
 /.quarto/
 /_output/
+/experiments/*-report.html
 **/*.quarto_ipynb
+/notebooks/*.ipynb

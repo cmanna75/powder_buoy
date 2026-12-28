@@ -1,0 +1,97 @@
+{
+  "data/exp002/raw/noaa_51001_pre2007.csv": {
+    "request": "https://coastwatch.pfeg.noaa.gov/erddap/tabledap/cwwcNDBCMet.csvp?time,latitude,longitude,WVHT,DPD,APD,MWD,WD,WSPD,BAR,PTDY,ATMP,DEWP,WTMP&station=%2251001%22&time%3E=1988-09-01T00:00:00Z&time%3C2007-10-01T00:00:00Z",
+    "bytes": 13247453,
+    "saved_at_utc": "2026-12-27T18:18:24.165738+00:00",
+    "sha256": "36ecc78808351751f4122c2406f0ce5f59387c715951f82bd4e1c5648fc43f10"
+  },
+  "data/exp002/raw/noaa_46001_pre2007.csv": {
+    "request": "https://coastwatch.pfeg.noaa.gov/erddap/tabledap/cwwcNDBCMet.csvp?time,latitude,longitude,WVHT,DPD,APD,MWD,WD,WSPD,BAR,PTDY,ATMP,DEWP,WTMP&station=%2246001%22&time%3E=1988-09-01T00:00:00Z&time%3C2007-10-01T00:00:00Z",
+    "bytes": 12587731,
+    "saved_at_utc": "2026-12-27T18:18:20.823213+00:00",
+    "sha256": "763205fce803245f6024a822a1742d3c3f37a518c9345a78c1f020fd5892d2f9"
+  },
+  "data/exp002/raw/noaa_46005_pre2007.csv": {
+    "request": "https://coastwatch.pfeg.noaa.gov/erddap/tabledap/cwwcNDBCMet.csvp?time,latitude,longitude,WVHT,DPD,APD,MWD,WD,WSPD,BAR,PTDY,ATMP,DEWP,WTMP&station=%2246005%22&time%3E=1988-09-01T00:00:00Z&time%3C2007-10-01T00:00:00Z",
+    "bytes": 12361747,
+    "saved_at_utc": "2026-12-27T18:18:18.502226+00:00",
+    "sha256": "29f699b5606b32a95c49944e3ee945e1275fced3c22ce59332a7318e66ecb3e6"
+  },
+  "data/exp002/raw/noaa_46050_pre2007.csv": {
+    "request": "https://coastwatch.pfeg.noaa.gov/erddap/tabledap/cwwcNDBCMet.csvp?time,latitude,longitude,WVHT,DPD,APD,MWD,WD,WSPD,BAR,PTDY,ATMP,DEWP,WTMP&station=%2246050%22&time%3E=1988-09-01T00:00:00Z&time%3C2007-10-01T00:00:00Z",
+    "bytes": 10282588,
+    "saved_at_utc": "2026-12-27T18:18:17.798639+00:00",
+    "sha256": "0ae55752bbe4ccdf25596e3b240943894a59e9cf4c88806927e942950bca15b8"
+  },
+  "data/exp002/raw/noaa_46059_pre2007.csv": {
+    "request": "https://coastwatch.pfeg.noaa.gov/erddap/tabledap/cwwcNDBCMet.csvp?time,latitude,longitude,WVHT,DPD,APD,MWD,WD,WSPD,BAR,PTDY,ATMP,DEWP,WTMP&station=%2246059%22&time%3E=1988-09-01T00:00:00Z&time%3C2007-10-01T00:00:00Z",
+    "bytes": 9436530,
+    "saved_at_utc": "2026-12-27T18:18:24.394599+00:00",
+    "sha256": "86f9bd0406557c7f7d8eba8e4e3b1e39e6f066c487a27eed47e5602e0202ae95"
+  },
+  "data/exp002/raw/snowbird_pre2007.json": {
+    "request": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=766%3AUT%3ASNTL&elements=PREC%2CWTEQ&duration=DAILY&beginDate=1988-10-01+00%3A00&endDate=2007-09-30+00%3A00&returnFlags=true&returnOriginalValues=true&returnSuspectData=false",
+    "bytes": 1089176,
+    "saved_at_utc": "2026-12-27T18:18:15.510228+00:00",
+    "sha256": "fadb0071aa87fa9b7ca481c20d74fdefd42e250aac5c58a875de1ce6670f3bbe"
+  },
+  "data/exp002/raw/snowbird_hourly_check.json": {
+    "request": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=766%3AUT%3ASNTL&elements=PREC&duration=HOURLY&beginDate=2016-12-01+00%3A00&endDate=2017-03-01+00%3A00&returnFlags=true",
+    "bytes": 118581,
+    "saved_at_utc": "2026-12-27T18:18:14.705853+00:00",
+    "sha256": "b7c9bb0c8ac8821b49f857b84aefff7553df451806f74e26880144cc661dea17"
+  },
+  "data/exp002/raw_daylabel/h2012.json": {
+    "request": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=766%3AUT%3ASNTL&elements=PREC&duration=HOURLY&beginDate=2011-12-01+00%3A00&endDate=2012-03-01+00%3A00",
+    "bytes": 91984,
+    "saved_at_utc": "2026-12-27T18:23:07.150985+00:00",
+    "sha256": "b8869d523d293f7173ff20c4009b01d14ba8c44eccde5a64d882ca773fa95c0b"
+  },
+  "data/exp002/raw_daylabel/h2020.json": {
+    "request": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=766%3AUT%3ASNTL&elements=PREC&duration=HOURLY&beginDate=2019-12-01+00%3A00&endDate=2020-03-01+00%3A00",
+    "bytes": 91533,
+    "saved_at_utc": "2026-12-27T18:23:07.271638+00:00",
+    "sha256": "0f3900c740dda4180d4f6a767fee7237a4645cfeba710d929f95ddc52296469a"
+  },
+  "data/exp002/raw_daylabel/h2025.json": {
+    "request": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=766%3AUT%3ASNTL&elements=PREC&duration=HOURLY&beginDate=2024-12-01+00%3A00&endDate=2025-03-01+00%3A00",
+    "bytes": 90409,
+    "saved_at_utc": "2026-12-27T18:23:07.188429+00:00",
+    "sha256": "22f6232d29f47ecc1185251efd8f52a6b1fd7ab6d9f4e54b3d68a46b3a8a4e3b"
+  },
+  "data/phase1/raw/2026-12-27/noaa_51001.csv": {
+    "request": "shared with EXP-001; see EXP-001-sources.json",
+    "bytes": 49716952,
+    "sha256": "5e7952ead4b3c26f81c8130fc9325d0f6e1be49ba76e3f75c7de7993148945dc"
+  },
+  "data/phase1/raw/2026-12-27/noaa_51101.csv": {
+    "request": "shared with EXP-001; see EXP-001-sources.json",
+    "bytes": 44047117,
+    "sha256": "086bea62cd1356ad4a43963cfa5406e36fc54db086d4c84d87a6005d9852ccc1"
+  },
+  "data/phase1/raw/2026-12-27/noaa_46001.csv": {
+    "request": "shared with EXP-001; see EXP-001-sources.json",
+    "bytes": 27346028,
+    "sha256": "d601056396e7d4519de91a11c504a67fc091771cd187c9a0c81f1b061ce3fbc6"
+  },
+  "data/phase1/raw/2026-12-27/noaa_46005.csv": {
+    "request": "shared with EXP-001; see EXP-001-sources.json",
+    "bytes": 34054376,
+    "sha256": "c47c5d19ac6f0a4e7c013b1d45241534371bc51acba2d9f8d9e0745b4bb1abb1"
+  },
+  "data/phase1/raw/2026-12-27/noaa_46050.csv": {
+    "request": "shared with EXP-001; see EXP-001-sources.json",
+    "bytes": 48363085,
+    "sha256": "6222c1d239f30069c6a1eec557656aff98a1637334596e48870f9d50dede46c6"
+  },
+  "data/phase1/raw/2026-12-27/noaa_46059.csv": {
+    "request": "shared with EXP-001; see EXP-001-sources.json",
+    "bytes": 46640734,
+    "sha256": "28f69b27929f9796c446979c15610d7406dc667fe06ed484a04e51441f28c70f"
+  },
+  "data/phase1/raw/2026-12-27/snowbird.json": {
+    "request": "shared with EXP-001; see EXP-001-sources.json",
+    "bytes": 4027637,
+    "sha256": "e65b3113422ccc8a25d0814bf680fc414b05efe9d4cec5b6b888efffdfc4bbec"
+  }
+}

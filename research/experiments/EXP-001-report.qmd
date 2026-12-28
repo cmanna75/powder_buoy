@@ -1,0 +1,88 @@
+---
+title: "EXP-001 — Pacific buoy signals and Snowbird precipitation"
+subtitle: "Lag discovery and independent winter verification"
+bibliography: ../references.bib
+format:
+  html:
+    embed-resources: true
+    toc: true
+jupyter: python3
+execute:
+  daemon: false
+  echo: false
+---
+
+This report reads the archived outputs of EXP-001. The study uses NOAA's total significant wave height and daily USDA Snowbird accumulated precipitation [@ndbcWaveCalc; @nrcsSnowbird]. The target is 0.25 inches or more of liquid-equivalent precipitation over a complete 48-hour window. The early storm signal and the forecast probability are separate checks.
+
+```{python}
+from pathlib import Path
+import json
+
+import pandas as pd
+from IPython.display import HTML, Image, Markdown, display
+
+root = Path("../../data/phase1")
+selection = json.loads((root / "development" / "selection.json").read_text())
+verified = root / "verification"
+figures = root / "figures"
+assoc = pd.read_csv(verified / "association.csv").iloc[0]
+scores = pd.read_csv(verified / "forecast_skill.csv")
+display(Markdown(
+    f"**Development winters:** {selection['development_winters'][0]}–{selection['development_winters'][-1]}. "
+    f"**Reserved winters:** {selection['reserved_winters'][0]}–{selection['reserved_winters'][-1]}. "
+    "Winters are labelled by their January year."
+))
+```
+
+## Data coverage
+
+Availability requires enough distinct hourly bins for the two trailing wave-height windows. Snowbird availability counts valid precipitation increments. Compare the periods with records before judging possible skill from a station. The archived source checksums and coverage tables are part of the run record.
+
+```{python}
+display(Image(filename=str(figures / "coverage.png")))
+```
+
+## Lag discovery and confirmation
+
+The team searched every daily lag from 0 to 30 in the development winters. The band accounts for searching across leads and for overlap in the daily outcomes. The reserved period was only used to confirm the selected association lead. Intervals use resampling of time blocks within winters [@kunsch1989bootstrap; @wilks2016stippling].
+
+```{python}
+display(Image(filename=str(figures / "lag.png")))
+display(Markdown(
+    f"The frozen lead was **{int(assoc.lead_days)} days**. The reserved risk difference was "
+    f"**{100 * assoc.risk_difference:+.1f} percentage points** "
+    f"(95% interval {100 * assoc.pointwise_low:+.1f} to {100 * assoc.pointwise_high:+.1f}; "
+    f"{int(assoc.matched_pops)} matched pops and {int(assoc.matched_controls)} control dates)."
+))
+```
+
+## Forecast skill
+
+The forecast lead was selected on development walk-forward predictions. Each score below compares the new and reference models on identical verification dates. Brier improvement is the reference loss minus the new loss, so positive values favor the new model [@gneitingRaftery2007].
+
+```{python}
+display(Markdown(f"**Frozen forecast lead:** {selection['forecast_lead_days']} days."))
+fields = ["model", "reference", "paired_cases", "brier", "reference_brier", "improvement", "ci_low", "ci_high"]
+display(HTML(scores[fields].to_html(index=False, float_format=lambda value: f"{value:.4f}")))
+display(Image(filename=str(figures / "forecast_skill.png")))
+```
+
+### Reliability and examples
+
+In the calibration figure, labels beside points are the number of forecasts in that probability bin. The timelines show representative pop-rule hits, missed precipitation windows, and false alarms where available. The vertical line is the issue date and the shaded region is the subsequent verifying interval.
+
+```{python}
+display(Image(filename=str(figures / "reliability.png")))
+timeline = figures / "case_timelines.png"
+if timeline.exists():
+    display(Image(filename=str(timeline)))
+```
+
+## Interpretation
+
+The confidence intervals are conditional on the winters and stations observed. Historical reporting delays are approximated rather than directly observed. USDA counter revisions, station outages, nearby storms, and atmospheric circulation can influence the results. Read the held-out scores and block-length and availability sensitivities before making a forecasting claim. The full scientific definitions and conclusions are recorded in the experiment and protocol documents.
+
+## References
+
+::: {#refs}
+:::

@@ -9,7 +9,7 @@ execute:
   daemon: false
 ---
 
-This dictionary distinguishes fields exported by the current fetchers from proposed research fields. Data from NOAA station `51101` and USDA Snowbird `766:UT:SNTL` are the starting point [@ndbcWaveCalc; @nrcsSnowbird].
+This dictionary distinguishes the original CSV exports from the tables used in EXP-001. NOAA station `51101` and USDA Snowbird `766:UT:SNTL` are the starting observations [@ndbcWaveCalc; @nrcsSnowbird].
 
 ## Current observations
 
@@ -22,15 +22,29 @@ This dictionary distinguishes fields exported by the current fetchers from propo
 | `SNWD` | USDA `SNWD` | in | Observed snow depth. Retain gaps and identify changes in observing practice. |
 | `WTEQ` | USDA `WTEQ` | in of water | Snow water equivalent. Retain gaps and source quality flags when available. |
 
-## Planned Phase 1 fields
+## Phase 1 research fields
 
 | Field | Unit or type | Contract | Method |
 | --- | --- | --- | --- |
+| `interval_end_utc` | UTC timestamp | Midnight after the Snowbird AWDB daily date label, converted to 08:00 UTC using the fixed UTC−08 offset. September 30 preserves the pre-reset counter. The October 1 amount stays unresolved across the reset. | `MET-001`, `MET-008` |
 | `precipitation_increment_inches` | in of water | Amount over a verified source interval. A missing or unresolved amount stays missing. | `MET-001` |
-| `storm_event` | Nullable binary | Threshold indicator for a complete target window. An incomplete window has a missing label. | `MET-001` |
+| `target_end_utc` | UTC timestamp | End of the future verifying interval for a particular issue, lead, and window length. | `MET-001` |
+| `event` | Nullable binary | Threshold indicator for a complete target window. An incomplete window has a missing label. | `MET-001` |
 | `wave_height_change_m` | m | Difference of two eligible trailing wave-height summaries. Can be positive or negative. | `MET-002` |
-| `buoy_pop` | Nullable binary | Episode onset detected using eligible observations available at issuance. Missing when coverage is insufficient. | `MET-002` |
-| `forecast_probability` | Dimensionless | Probability in `[0, 1]` for a named target and lead. Store issue time, valid interval, and model version with each value. | `MET-004` |
+| `observed_pop_signal` | Nullable binary | Episode onset detected using eligible observations available at issuance. Missing when coverage is insufficient. In the association case table the same type of indicator is named `pop`. | `MET-002` |
+| Forecast columns such as `climatology`, `51101`, and `network` | Dimensionless | Probabilities in `[0, 1]` for the specified issue, target, and lead. The model versions and settings are tied to the run manifest. The forecast table's `pop` column is the model probability based on the pop signal. | `MET-004` |
+
+## EXP-002 fields
+
+| Field | Unit or type | Contract | Method |
+| --- | --- | --- | --- |
+| `H` | m | Mean `WVHT` over the 24 h ending 3 h before issue. Missing with fewer than 12 hourly values. | `MET-005` |
+| `rise` | m | `H` minus its lowest value on the previous three days. Missing with fewer than two of them. | `MET-005` |
+| `rd` | Probability, or in for precipitation totals | Mean pop-minus-control difference. | `MET-006` |
+| `p_point`, `p_scan` | Dimensionless | One-sided p-value for one lag, and allowing for all 31 lags. | `MET-006` |
+| `p_<model>`, `a_<model>` | Probability, in | Forecast storm probability and 48-hour amount. | `MET-007` |
+
+EXP-002 assigns AWDB daily `PREC` label D to the reading at the end of station day D.
 
 ## Unit check
 

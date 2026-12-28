@@ -1,0 +1,74 @@
+{
+  "code": {
+    "__init__.py": "c48b9c53dac18edd69af41dbcb03b906ebad9355aa467c753ec4131f7ace5732",
+    "clock_audit.py": "7b04c889e3cb5b49f6bb623001a24de2ce3628ac1ff6aea5b11908a14c1af6fa",
+    "dataset.py": "6d87a84fba5c39106e31f0a5d68f68cbfb88793bf40ed3b01e4041a447d253f0",
+    "figures.py": "ed6de26a3b9de636e02f0cc96b21555d30dad5c03f1a0ab0044322ffc7efced7",
+    "forecast.py": "cbf3edd3e22f0ea0cd5ec163956b66428ca6e46974bb1c24874d597b28d726e1",
+    "gefs.py": "a459dd0d573615d7e0c864178d4ab8ff7b420f8e37403f3e0e3c934de5b26938",
+    "lag.py": "19da4b697cc167d880f0d3ce9b9a336f259e5aacfa6487831e151c86f6dc6a1c",
+    "phase1.py": "f67eef2ae5d3ae9f9473bd3aa9e02db90defdf071a8d2dc79cfeb4cd44811163",
+    "phase2.py": "3a13a44a64375b3ee2df502cba63db23a84ad7ee56a841bbe161cea90fff229a",
+    "phase2_sensitivity.py": "bb2afefe0a002f41cf55849a9044b129ef08a0f0d500455885c48ba7135164de",
+    "sources.py": "4aec25cfa77a5835dc210ac6ace9bafbe5a105d56a767b2f2a6e61b208d6e5a9"
+  },
+  "gefs": {
+    "asset": "https://dynamical-noaa-gefs.s3.us-west-2.amazonaws.com/noaa-gefs-forecast-35-day/v0.2.0.icechunk",
+    "collection": "https://stac.dynamical.org/noaa-gefs-forecast-35-day/collection.json",
+    "snapshot": "PXN6TS0NEAW487G2Q6Z0"
+  },
+  "gefs_extracts": {
+    "gefs_2021.parquet": "b183591e9b26ac84bbf8765bfe76fb08516d323b3052caa69af53f71c3bfb667",
+    "gefs_2022.parquet": "db1e2d0cf02286342efe94947dbd52ab886e6a178288276b40a882739819b64f",
+    "gefs_2023.parquet": "800c783b52552ca4746bb34645633289ad778986e09bf0a7755078a273aad829",
+    "gefs_2024.parquet": "1e5536a3cab5a5a61f0b238d8d42e2b8a40f98f72173798d3b50da51f242141c",
+    "gefs_2025.parquet": "0ff10cca0a9f18c5c281da074a89b3ec0b85db04719a5e48af815ca26630a378",
+    "gefs_2026.parquet": "445f2896666e587b13ccde25a0b3e8eca76c3d072ca129cf4e6570c597748447"
+  },
+  "lockfile": "f0491a8afb03b9c5c59dbf3f2c9a05c517dda03ee16741c378773286d0d5b95b",
+  "observations": {
+    "46001_hourly.parquet": "55a4a57b9a526cd8b4bd9c7dd270c4f5719e0dabc9d4619ce2a6a00d7e645189",
+    "46005_hourly.parquet": "5e7674d63deb0384d7a06541026503ea641c7ae54b43cd1eae3a27d953c32bd7",
+    "46050_hourly.parquet": "3680abbcf7111730179a09609afe1baf6671a1932d26c692ff7cdce4042a72c6",
+    "46059_hourly.parquet": "0dc3231b1f731647ad641e3429aeda802be4003dbe8af2511c4a46aeac202103",
+    "51001_hourly.parquet": "2147f0c0101ed7fc06d3a0443b0154a06f48f72a100b748e8493128c3da911b6",
+    "51101_hourly.parquet": "13433218e81018105a32ee194e973182f4c3b578598feb45b4b9d3e3a755596b",
+    "snowbird_daily.parquet": "ace086ce9253c5a270bd2ab877845d8f064f6d326289091ef55717487c9885ec"
+  },
+  "outputs": {
+    "coverage.csv": "e82502847e5fc2777b41290fe6390901dbbc6962189dd39f89f987996ee3af5a",
+    "development_skill.csv": "0310cb5102ddf7364a44b127b14dd1139bf58d2beb2524f8224cc053aad89031",
+    "forecast_cases.parquet": "75d252a75c55258317e5514e82de9f13e8222a0cc3d06fe5998b3153b0c9c52c",
+    "reliability.csv": "b26cfdb320a1b276b9e35ba4c0fd399596ae92ba8fcb592b5f0a83038454e5ab",
+    "reserved_skill.csv": "a29246b41e84726523fd2f1b11158cb3ac49b107bb60137bf03800be09b94611"
+  },
+  "settings": {
+    "bootstrap_block_days": 21,
+    "bootstrap_replicates": 1200,
+    "buoy_delay_hours": 1,
+    "development_end": 2024,
+    "final_winter": 2026,
+    "initialization_hour_utc": 0,
+    "leads_days": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "minimum_hour_bins": 18,
+    "minimum_members": 24,
+    "minimum_run_age_hours": 8,
+    "pacific": [
+      45.0,
+      -130.0
+    ],
+    "seed": 46050,
+    "site": [
+      40.5,
+      -111.75
+    ],
+    "threshold_inches": 0.25,
+    "window_hours": 48,
+    "winter_start": 2021
+  }
+}

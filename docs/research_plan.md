@@ -18,6 +18,8 @@ The [scientific review guide](scientific_review.md) explains how to audit a stud
 
 ## Phase 1 — Pacific buoy research
 
+The reference study is complete. See [EXP-001](../research/experiments/EXP-001.md) for its frozen comparisons, final results, and reproducibility record, and [the source inventory](data_sources.md) for observed coverage.
+
 ### Research questions
 
 1. **Test the Powder Buoy on its own.** After a wave-height jump at NOAA station `51101`, when, if at all, do the odds of a Snowbird storm increase after accounting for seasonality? Does that signal improve forecasts over seasonal climatology in winters held out from model development?
@@ -106,6 +108,8 @@ Use the buoy-only report to decide which buoy features, if any, to carry into fo
 Build the first coverage report from the existing `51101` and Snowbird outputs to establish the longest usable period for the standalone test. Add `51001` coverage and identify the matched windows for the first two-buoy comparison. Inventory the Alaska and West Coast candidates while the single-buoy experiment is under development.
 
 ## Phase 2 — Short- and medium-range forecasts
+
+The [first Snowbird forecast pilot](../research/experiments/EXP-003.md) now issues probabilities at leads of 0–3 days using the [audited Snowbird clock](../research/experiments/EXP-004.md). Additional buoy and gauge-input results are in [EXP-005](../research/experiments/EXP-005.md) and [EXP-006](../research/experiments/EXP-006.md).
 
 Develop site-specific precipitation, temperature, wind, and probabilistic snowfall forecasts for Snowbird. Start with archived GFS, GEFS, and HRRR runs. Compare against the NOAA National Blend of Models (NBM), and evaluate ECMWF IFS, AIFS, and ensembles, RRFS, or other models as archive coverage and research needs allow. Candidate access routes include NOAA open data on AWS, the University of Utah HRRR Zarr archive and Weather Center, ECMWF Open Data, the Open-Meteo Previous Runs and Single Runs APIs, and Herbie.
 

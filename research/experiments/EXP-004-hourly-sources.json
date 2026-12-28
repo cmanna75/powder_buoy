@@ -1,0 +1,18 @@
+{
+  "2016-02-01.json": {
+    "request": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=766%3AUT%3ASNTL&elements=PREC&duration=HOURLY&beginDate=2016-02-01+00%3A00&endDate=2016-02-12+00%3A00&returnFlags=true&returnOriginalValues=true",
+    "sha256": "2f25835483062daf63cfa8e6589f176783b4ce44bbf0e46ec5c08c7fed60d258"
+  },
+  "2023-03-01.json": {
+    "request": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=766%3AUT%3ASNTL&elements=PREC&duration=HOURLY&beginDate=2023-03-01+00%3A00&endDate=2023-03-12+00%3A00&returnFlags=true&returnOriginalValues=true",
+    "sha256": "b6ceb293b37fc3f545ffae4fddbf400a0da347c588669bb5cc3e8380cdc24fae"
+  },
+  "2025-09-26.json": {
+    "request": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=766%3AUT%3ASNTL&elements=PREC&duration=HOURLY&beginDate=2025-09-26+00%3A00&endDate=2025-10-07+00%3A00&returnFlags=true&returnOriginalValues=true",
+    "sha256": "32e2dc169bdd7df5ea6a2aca63e55483b0e377fe9344530fd70a4878fc1b1fd8"
+  },
+  "2026-12-03.json": {
+    "request": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=766%3AUT%3ASNTL&elements=PREC&duration=HOURLY&beginDate=2026-12-03+00%3A00&endDate=2026-12-14+00%3A00&returnFlags=true&returnOriginalValues=true",
+    "sha256": "e362dbac93a39008d528c23961eefbde828fa9954208efc0e396c21c8caa817d"
+  }
+}

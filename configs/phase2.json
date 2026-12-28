@@ -1,0 +1,18 @@
+{
+  "winter_start": 2021,
+  "development_end": 2024,
+  "final_winter": 2026,
+  "leads_days": [0, 1, 2, 3],
+  "threshold_inches": 0.25,
+  "window_hours": 48,
+  "initialization_hour_utc": 0,
+  "minimum_run_age_hours": 8,
+  "minimum_members": 24,
+  "site": [40.5, -111.75],
+  "pacific": [45.0, -130.0],
+  "buoy_delay_hours": 1,
+  "minimum_hour_bins": 18,
+  "bootstrap_replicates": 1200,
+  "bootstrap_block_days": 21,
+  "seed": 46050
+}

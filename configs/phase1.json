@@ -1,0 +1,33 @@
+{
+  "start_date": "2007-10-01",
+  "end_date": "2026-12-27",
+  "stations": {
+    "51101": "Northwestern Hawaii Two",
+    "51001": "Northwestern Hawaii One",
+    "46001": "Western Gulf of Alaska",
+    "46005": "West Washington",
+    "46050": "Stonewall Bank, Oregon",
+    "46059": "West California"
+  },
+  "snowbird": "766:UT:SNTL",
+  "minimum_hour_bins": 18,
+  "publication_delay_hours": 1,
+  "sensitivity_delay_hours": 6,
+  "verification_delay_hours": 24,
+  "first_winter": 2009,
+  "holdout_start_winter": 2023,
+  "last_winter": 2026,
+  "minimum_training_winters": 4,
+  "coverage_threshold": 0.75,
+  "pop_quantile": 0.9,
+  "pop_episode_gap_days": 2,
+  "control_buffer_days": 2,
+  "target_inches": 0.25,
+  "target_days": 2,
+  "maximum_lag_days": 30,
+  "minimum_matched_pops": 20,
+  "bootstrap_replicates": 1200,
+  "bootstrap_block_days": 35,
+  "sensitivity_block_days": [21, 49],
+  "seed": 51101
+}

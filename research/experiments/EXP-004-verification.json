@@ -1,0 +1,19 @@
+{
+  "frozen_selection_sha256": "1d3c63b070fbeab1f9c1e105d84f17e5470d4a58f5c075bdf0a186f433d31a38",
+  "outputs": {
+    "amount_error.csv": "1d8253c565b910f31bd3b31540ac7c2fd84717de2a8c56e2c7e56246a620f4e3",
+    "association.csv": "0a7c3cda80d0ae724d1d15fe49f7d47ce5765cfce99f5fb16d4643596c4e426a",
+    "association_block_21.csv": "f9f5f43d6834eb81a74a60a5d9af257d76e60725f34d9cc9a9df3979af01e8c7",
+    "association_block_49.csv": "d73f9c6bd5c1aecb747fe3085fecdf6909d02b66aba7748799bd2304b477659b",
+    "association_by_winter.csv": "1a1e6b97e40adf86e2e6dcabb7edef5e167b2dcb30f775b33beef4e9ed32e08f",
+    "forecast_block_sensitivity.csv": "1dd8e89ab9580dd15781a0c18d3b858a1e501bbf63eae82ef3ba91552a6cab23",
+    "forecast_by_winter.csv": "e5915983df8f9e93d8f1a1c10eb250f54c68ce8bd54f51b40714e9886b2bf033",
+    "forecast_cases.csv": "d8e44bc55d611a0e28abc87e4fcdd2aaba4004751e54100444645b3fe8f15d49",
+    "forecast_cases.parquet": "20f840d231baf94c5f515115393f3957a23856346ab241c3356f45bd4ef45653",
+    "forecast_delay_sensitivity.csv": "7041643f4e6cfbc2b33ec0c3397d257f2677e87b06e8ccc6966c5c5e12b3bf6a",
+    "forecast_skill.csv": "86cd0f73f71c944531d53d6e0c61b93b2b774e3d0c39c5abe074c7af9f9bfecf",
+    "model_coefficients.csv": "a8360443b8132c5e07049a979f4205e94444dfbb77caa4d1642cb0761f2920b2",
+    "pop_cases.csv": "f40ba602346f8d866cad27ded9c2c5d8eb3636aeb81b2cdd0ea69d2d2f194224",
+    "reliability.csv": "3aa493f82c5cd77229ceb8b29da27a8da55b2ec2509ecdbdb5d4239f22ae9b6b"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "axds_51101.csv": {
+    "bytes": 20726321,
+    "request": "https://erddap.sensors.axds.co/erddap/tabledap/gov-ndbc-51101.csvp?time,sea_surface_swell_wave_significant_height,sea_surface_swell_wave_period,sea_surface_swell_wave_from_direction,sea_surface_wind_wave_significant_height,sea_surface_wind_wave_period,sea_surface_swell_wave_significant_height_qc_agg,sea_surface_wind_wave_significant_height_qc_agg&time>=2007-10-01T00:00:00Z&time<2026-12-27T00:00:00Z",
+    "retrieved_at_utc": "2026-12-27T17:23:56.798058+00:00",
+    "sha256": "0d53cb5e667fa8298309be032e2630492fef2447036e9c9739e13209cb5100bb"
+  },
+  "axds_info.csv": {
+    "bytes": 66803,
+    "request": "https://erddap.sensors.axds.co/erddap/info/gov-ndbc-51101/index.csv",
+    "retrieved_at_utc": "2026-12-27T17:23:54.731751+00:00",
+    "sha256": "ff694a874c7e15caeac54fb331a9a4b0fd5f160aa326f24d1dd554c33e758ad6"
+  },
+  "noaa_46001.csv": {
+    "bytes": 27346028,
+    "request": "https://coastwatch.pfeg.noaa.gov/erddap/tabledap/cwwcNDBCMet.csvp?time,latitude,longitude,WVHT,DPD,APD,MWD,WD,WSPD,BAR,PTDY,ATMP,DEWP,WTMP&station=\"46001\"&time>=2007-10-01T00:00:00Z&time<2026-12-27T00:00:00Z",
+    "retrieved_at_utc": "2026-12-27T17:24:16.403856+00:00",
+    "sha256": "d601056396e7d4519de91a11c504a67fc091771cd187c9a0c81f1b061ce3fbc6"
+  },
+  "noaa_46005.csv": {
+    "bytes": 34054376,
+    "request": "https://coastwatch.pfeg.noaa.gov/erddap/tabledap/cwwcNDBCMet.csvp?time,latitude,longitude,WVHT,DPD,APD,MWD,WD,WSPD,BAR,PTDY,ATMP,DEWP,WTMP&station=\"46005\"&time>=2007-10-01T00:00:00Z&time<2026-12-27T00:00:00Z",
+    "retrieved_at_utc": "2026-12-27T17:24:22.349257+00:00",
+    "sha256": "c47c5d19ac6f0a4e7c013b1d45241534371bc51acba2d9f8d9e0745b4bb1abb1"
+  },
+  "noaa_46050.csv": {
+    "bytes": 48363085,
+    "request": "https://coastwatch.pfeg.noaa.gov/erddap/tabledap/cwwcNDBCMet.csvp?time,latitude,longitude,WVHT,DPD,APD,MWD,WD,WSPD,BAR,PTDY,ATMP,DEWP,WTMP&station=\"46050\"&time>=2007-10-01T00:00:00Z&time<2026-12-27T00:00:00Z",
+    "retrieved_at_utc": "2026-12-27T17:24:29.139085+00:00",
+    "sha256": "6222c1d239f30069c6a1eec557656aff98a1637334596e48870f9d50dede46c6"
+  },
+  "noaa_46059.csv": {
+    "bytes": 46640734,
+    "request": "https://coastwatch.pfeg.noaa.gov/erddap/tabledap/cwwcNDBCMet.csvp?time,latitude,longitude,WVHT,DPD,APD,MWD,WD,WSPD,BAR,PTDY,ATMP,DEWP,WTMP&station=\"46059\"&time>=2007-10-01T00:00:00Z&time<2026-12-27T00:00:00Z",
+    "retrieved_at_utc": "2026-12-27T17:24:33.971354+00:00",
+    "sha256": "28f69b27929f9796c446979c15610d7406dc667fe06ed484a04e51441f28c70f"
+  },
+  "noaa_51001.csv": {
+    "bytes": 49716952,
+    "request": "https://coastwatch.pfeg.noaa.gov/erddap/tabledap/cwwcNDBCMet.csvp?time,latitude,longitude,WVHT,DPD,APD,MWD,WD,WSPD,BAR,PTDY,ATMP,DEWP,WTMP&station=\"51001\"&time>=2007-10-01T00:00:00Z&time<2026-12-27T00:00:00Z",
+    "retrieved_at_utc": "2026-12-27T17:24:12.651823+00:00",
+    "sha256": "5e7952ead4b3c26f81c8130fc9325d0f6e1be49ba76e3f75c7de7993148945dc"
+  },
+  "noaa_51101.csv": {
+    "bytes": 44047117,
+    "request": "https://coastwatch.pfeg.noaa.gov/erddap/tabledap/cwwcNDBCMet.csvp?time,latitude,longitude,WVHT,DPD,APD,MWD,WD,WSPD,BAR,PTDY,ATMP,DEWP,WTMP&station=\"51101\"&time>=2007-10-01T00:00:00Z&time<2026-12-27T00:00:00Z",
+    "retrieved_at_utc": "2026-12-27T17:24:07.024596+00:00",
+    "sha256": "086bea62cd1356ad4a43963cfa5406e36fc54db086d4c84d87a6005d9852ccc1"
+  },
+  "noaa_info.csv": {
+    "bytes": 20676,
+    "request": "https://coastwatch.pfeg.noaa.gov/erddap/info/cwwcNDBCMet/index.csv",
+    "retrieved_at_utc": "2026-12-27T17:23:54.255242+00:00",
+    "sha256": "a45bebc18b5d1f488aadcca02064b4bb6d722ef5664012995c316720f6c02c75"
+  },
+  "snowbird.json": {
+    "bytes": 4027637,
+    "request": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=766%3AUT%3ASNTL&elements=PREC%2CWTEQ%2CSNWD%2CTOBS%2CTMIN%2CTMAX%2CTAVG&duration=DAILY&beginDate=2007-10-01+00%3A00&endDate=2026-12-27+00%3A00&returnFlags=true&returnOriginalValues=true&returnSuspectData=false",
+    "retrieved_at_utc": "2026-12-27T17:23:57.222682+00:00",
+    "sha256": "e65b3113422ccc8a25d0814bf680fc414b05efe9d4cec5b6b888efffdfc4bbec"
+  },
+  "snowbird_station.json": {
+    "bytes": 36976,
+    "request": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/stations?stationTriplets=766%3AUT%3ASNTL&returnStationElements=true",
+    "retrieved_at_utc": "2026-12-27T17:23:54.800673+00:00",
+    "sha256": "2d9e0c295c12c299f1a4ee064894a27cf463eb5ece79287aca4a11bb47f23746"
+  },
+  "station_46001.csv": {
+    "bytes": 221,
+    "request": "https://coastwatch.pfeg.noaa.gov/erddap/tabledap/cwwcNDBCMet.csvp?station_id,station_name,station_type,owner_name,data_coverage_start,data_coverage_end&station=\"46001\"&distinct()",
+    "retrieved_at_utc": "2026-12-27T17:24:12.851432+00:00",
+    "sha256": "0002a043155390186b598d4f0cddf538a883f6feeedbbaf8d4002701f2131509"
+  },
+  "station_46005.csv": {
+    "bytes": 204,
+    "request": "https://coastwatch.pfeg.noaa.gov/erddap/tabledap/cwwcNDBCMet.csvp?station_id,station_name,station_type,owner_name,data_coverage_start,data_coverage_end&station=\"46005\"&distinct()",
+    "retrieved_at_utc": "2026-12-27T17:24:16.784794+00:00",
+    "sha256": "0511d1ace351ac133786911637f96d065e3ca4bae9e254625fe422b986ba2a6a"
+  },
+  "station_46050.csv": {
+    "bytes": 201,
+    "request": "https://coastwatch.pfeg.noaa.gov/erddap/tabledap/cwwcNDBCMet.csvp?station_id,station_name,station_type,owner_name,data_coverage_start,data_coverage_end&station=\"46050\"&distinct()",
+    "retrieved_at_utc": "2026-12-27T17:24:22.528674+00:00",
+    "sha256": "2fed77df4baf071fe4f926a07580abd171b6162617e5c07197434088870286bd"
+  },
+  "station_46059.csv": {
+    "bytes": 211,
+    "request": "https://coastwatch.pfeg.noaa.gov/erddap/tabledap/cwwcNDBCMet.csvp?station_id,station_name,station_type,owner_name,data_coverage_start,data_coverage_end&station=\"46059\"&distinct()",
+    "retrieved_at_utc": "2026-12-27T17:24:29.301428+00:00",
+    "sha256": "b32b8695ab4239a3b2ba3484ce7ecd333fa92e5c5963edaf85b6c80d304030ee"
+  },
+  "station_51001.csv": {
+    "bytes": 225,
+    "request": "https://coastwatch.pfeg.noaa.gov/erddap/tabledap/cwwcNDBCMet.csvp?station_id,station_name,station_type,owner_name,data_coverage_start,data_coverage_end&station=\"51001\"&distinct()",
+    "retrieved_at_utc": "2026-12-27T17:24:07.302124+00:00",
+    "sha256": "572e472efb4a8807d1a4478e7566349b72f3b268eeb949985a05a730d01f3b2d"
+  },
+  "station_51101.csv": {
+    "bytes": 212,
+    "request": "https://coastwatch.pfeg.noaa.gov/erddap/tabledap/cwwcNDBCMet.csvp?station_id,station_name,station_type,owner_name,data_coverage_start,data_coverage_end&station=\"51101\"&distinct()",
+    "retrieved_at_utc": "2026-12-27T17:23:57.468340+00:00",
+    "sha256": "35c45615ac0d97df1e640fd5c326f9ee07a4a3beecd23dbff4d6e16a0ff022d8"
+  }
+}

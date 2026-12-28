@@ -1,0 +1,838 @@
+{
+  "gefs": {
+    "store": "s3://dynamical-noaa-gefs/noaa-gefs-forecast-35-day/v0.2.0.icechunk/",
+    "snapshot": "PXN6TS0NEAW487G2Q6Z0",
+    "retrieved": "2026-12-27T19:55:41.538359+00:00",
+    "grid_points": "40.5, 40.75 N; 111.75, 111.5 W"
+  },
+  "ifs": {
+    "store": "s3://dynamical-ecmwf-ifs-ens/ecmwf-ifs-ens-forecast-15-day-0-25-degree/v0.1.0.icechunk/",
+    "snapshot": "76RPPNNMWTEG94JZV3F0",
+    "retrieved": "2026-12-27T19:55:41.711621+00:00",
+    "grid_points": "40.5, 40.75 N; 111.75, 111.5 W"
+  },
+  "nbm": {
+    "pattern": "https://noaa-nbm-grib2-pds.s3.amazonaws.com/blend.YYYYMMDD/07/text/blend_nbptx.t07z",
+    "station": "SBDU1",
+    "note": "blend_nbetx was also saved and is unused"
+  },
+  "snotel": {
+    "service": "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data",
+    "station": "766:UT:SNTL"
+  },
+  "buoys": "Raw files listed in EXP-002-sources.json",
+  "files": {
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2020-11.npz": {
+      "bytes": 278819,
+      "sha256": "7e36e671dc475308d10d2c5f202aa2d92f9fa03161f74e020ffb0f677e9e29c7"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2020-12.npz": {
+      "bytes": 302424,
+      "sha256": "2ee2d650bb0f12b8377b3079819a7e7706f2ab3a52b23dbfbaf0cfc70298fee5"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2021-01.npz": {
+      "bytes": 306448,
+      "sha256": "155bec4ba9d2cd1632682bbe225f06ef1e13f3ba44fb7597b0d7985dc703286b"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2021-02.npz": {
+      "bytes": 258170,
+      "sha256": "2a38b1ac53df703352dda9723d0f542f0150303bc5cfdab2a3bf137b5a32cc0b"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2021-03.npz": {
+      "bytes": 282732,
+      "sha256": "de0e0c74df053bc3050bffdf683d1dba513751f52c6f0186e7fb853a133f5b6c"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2021-11.npz": {
+      "bytes": 295381,
+      "sha256": "5df898236a4dad9ad56f2bbfee66e80689ab43e01b5723392a99ea469b25b07b"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2021-12.npz": {
+      "bytes": 306376,
+      "sha256": "5901fad63845fc7907edf845e5ac393a57659108e1fa382ca8ddb4804fb159a3"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2022-01.npz": {
+      "bytes": 305045,
+      "sha256": "1a6b73a34a965b29ef6df06325a88b55ff14e0656c8272d24d5fbb946d4af450"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2022-02.npz": {
+      "bytes": 263530,
+      "sha256": "a94028334e8ae6366262c192503e2f14d7e5c4e7a62565a4bd4dc9988ee64f62"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2022-03.npz": {
+      "bytes": 294141,
+      "sha256": "bb73a934a6030edbb3593a8d3a5978644b79c1e2dc0a34825150836fcd45d016"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2022-11.npz": {
+      "bytes": 278747,
+      "sha256": "2ad1196abd241c288053c34f39a14ae5c4154d24bc56c1ff259d8d6bb3d38ce0"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2022-12.npz": {
+      "bytes": 299577,
+      "sha256": "7915db74e0a95019f3c568032bab6ee36dabce324387d970bcf5877c0869181f"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2023-01.npz": {
+      "bytes": 288525,
+      "sha256": "bb26d51dcc98b4991fead6112fe04d52297b5aa01a4602150a613de6f70c7be6"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2023-02.npz": {
+      "bytes": 251257,
+      "sha256": "4ac27c062e1f661cf5645fcf0fb87d15f221c26261533cffead35a7f45c748ec"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2023-03.npz": {
+      "bytes": 291285,
+      "sha256": "b771ed51819f0c8ac9abe31ffb0641a0ba556e67d664cd170de56f0d114c3122"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2023-11.npz": {
+      "bytes": 283714,
+      "sha256": "c35a8623663f911e8d3c280c7bc3d434a59f60c98c3463d9faac09e8927fda7f"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2023-12.npz": {
+      "bytes": 308532,
+      "sha256": "2036e16f68bfad76989e52b108ad5d220956cdb19cd7d5864bb067dd3842cfbe"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2024-01.npz": {
+      "bytes": 294749,
+      "sha256": "2a462790e8c4098d66472483274b1c5a3eb0836cfb47400c76d095550bb62cf2"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2024-02.npz": {
+      "bytes": 280091,
+      "sha256": "0f9391f3b016391d3838d8bda614ca02dc2d9cad421db3e59b5cdfbda3f5666d"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2024-03.npz": {
+      "bytes": 285816,
+      "sha256": "8fe503552991d9a85dcae4dbabfaa1ea0d44aea7f3066259decb08404e30a20c"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2024-11.npz": {
+      "bytes": 281613,
+      "sha256": "6203f90fe26a6213b6896dc39e8045ebfce29f54c6e0023f84953c36842c8a86"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2024-12.npz": {
+      "bytes": 312409,
+      "sha256": "a7f3a538710896b4258c93f45c315b64a416c91d5aaf7f274d6013f3b417c774"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2025-01.npz": {
+      "bytes": 300452,
+      "sha256": "6da7f144157a9b13001211d28bafa18c60b3e1e5c108f82f2a401a756f356c9f"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2025-02.npz": {
+      "bytes": 271155,
+      "sha256": "05eb7f7738e88d77ee2fd0017e060fed7155754758d50e2001c9fa4e5087a15f"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2025-03.npz": {
+      "bytes": 290000,
+      "sha256": "2d50f5c886c99cab605c02e6f87477368798e32c68a4218b29c9f184f76640ca"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2025-11.npz": {
+      "bytes": 295473,
+      "sha256": "02a5291a46d2edb52b56edb9056728e2f61f6baf79974d99b660ef6bada273d5"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2025-12.npz": {
+      "bytes": 320155,
+      "sha256": "fb252b2b157a803db55d7ee304e8013c7239583230ff20b2a2b16ada83a78520"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2026-01.npz": {
+      "bytes": 305828,
+      "sha256": "b4064d6d450c2a5ffc88da20539e74abe977c200260f044a1d478b06bd6bbe5c"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2026-02.npz": {
+      "bytes": 275942,
+      "sha256": "2c06560dba307325238451bdf9d950c921808180e4c31de09c6400ee91af1f63"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2026-03.npz": {
+      "bytes": 297725,
+      "sha256": "2c00d423b034dd8dfd8e0c09148f14a5259fdcd77c3defec35a0d808d8d5d5a5"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2026-11.npz": {
+      "bytes": 293297,
+      "sha256": "b7d76e699070f825ec8e1bec2b43627580ddb85b6077afeb6b89be3366ceccc2"
+    },
+    "data/exp020/raw/gefs_precipitable_water_atmosphere_2026-12.npz": {
+      "bytes": 263134,
+      "sha256": "2343352636470cee96ebfdca8716b4173ae81e4ba727efee45b8e9a559a86ee5"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2020-11.npz": {
+      "bytes": 217276,
+      "sha256": "fd788ca6fa1c4d7983362af86e7772c4e048b76973cbfdbbcb4f2740c63fae2c"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2020-12.npz": {
+      "bytes": 304164,
+      "sha256": "1594e6110ae07e928dbbbe1b9a2e211f4ef0111873fb795285389e61f2ec774e"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2021-01.npz": {
+      "bytes": 298374,
+      "sha256": "aa5dadec20b40efa42c0c308676c13be1c3d372c4677da19a55adff568f8c2ed"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2021-02.npz": {
+      "bytes": 308875,
+      "sha256": "849590c88dcdcf2bd2b0ae61cde852dc2c6eea2fa73fe78e70920e9c96b6c47b"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2021-03.npz": {
+      "bytes": 279859,
+      "sha256": "e8372095bb381510bbe981c933bc40c068ef23e9b6aacae2669e062756161ba9"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2021-11.npz": {
+      "bytes": 212411,
+      "sha256": "1abb7708613f98030878d9c7553e1a718b6493f4e8f75b7f1bae03765e646929"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2021-12.npz": {
+      "bytes": 378961,
+      "sha256": "fd5868d59b8250ae9a5987b0c05ee2e2d22a967e7b2d5d5e729130f83a61afa9"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2022-01.npz": {
+      "bytes": 222035,
+      "sha256": "a836c832be6ec9044e0dddf340a9747a77677459c807a47a129d4951fbab8b5c"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2022-02.npz": {
+      "bytes": 225586,
+      "sha256": "4aeb62f6d9b02aa9577b8f41b784dcd103c6662ca2897928fc31530c40bcadcd"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2022-03.npz": {
+      "bytes": 287664,
+      "sha256": "7fe2f3e9ce899a418cc6c755673305de1f818a98bdcc8156436666831fe2ad24"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2022-11.npz": {
+      "bytes": 267200,
+      "sha256": "25c409e08c5da16a247c4d81e9d2aebca28f5943fd2fe770afc1ef977d1e853e"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2022-12.npz": {
+      "bytes": 378340,
+      "sha256": "0aa5e24341c824ddf0ff803f998b3518442fc5e7fdf4b0b3debdbb84867f2a31"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2023-01.npz": {
+      "bytes": 370645,
+      "sha256": "59c4cb67ffa9497808fef606c73acb58ec207590af305ec858f7578d15c6ba2d"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2023-02.npz": {
+      "bytes": 329078,
+      "sha256": "a1eb41b71d4837e4da0addf69e46028eb7ce067ce19e17c5f4c9ab31b39dab62"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2023-03.npz": {
+      "bytes": 436253,
+      "sha256": "9ca069b2fd159ceae26ad73f3331ed2e293cd000dcc6a5675bb12aed22d747fd"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2023-11.npz": {
+      "bytes": 232825,
+      "sha256": "420359067a96ed89fcaf798e1a4f1c2e96606541644c32ee815f6e50e36ed40e"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2023-12.npz": {
+      "bytes": 250460,
+      "sha256": "b4ff727bc30b6a771455fcf22d0f8f06a64ecee46cf8e95d4322019526cd19bc"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2024-01.npz": {
+      "bytes": 356862,
+      "sha256": "df0b2d9270e0b8ebc564d508361b8bcb60a43256b92c2ab5f71d0a5b337e73db"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2024-02.npz": {
+      "bytes": 347644,
+      "sha256": "828fe999c9629e723f7fb46385e71aa222248641be89bd0302885d95f73563f0"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2024-03.npz": {
+      "bytes": 346231,
+      "sha256": "49fbb6b772b75e2941ab603a4f4788f2b24a8a94fc151adfa5981765bdf4364c"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2024-11.npz": {
+      "bytes": 228564,
+      "sha256": "1ec30b424f1f3a462eb282312fcd1b0d50ff6959256f6fe13c0d6a8c84860ec8"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2024-12.npz": {
+      "bytes": 270996,
+      "sha256": "09c7516901a623a8eabab0d62ea3750e597bf751ee7e8a731722a46c0685e1ed"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2025-01.npz": {
+      "bytes": 265784,
+      "sha256": "2b82a2de02ade979aee0ea0570414748a140e91007a52728f6b7890ecd627892"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2025-02.npz": {
+      "bytes": 304530,
+      "sha256": "0797b9af27b65c60d2187adb68ef71b6db957cdf4ab836b07cf4bdba58e1d12b"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2025-03.npz": {
+      "bytes": 351964,
+      "sha256": "ce02e38b7a205b612d43069538661abd1b6bd26c78bf52c96d034e2fc6f3c59c"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2025-11.npz": {
+      "bytes": 261996,
+      "sha256": "3b98c4ebe2e73b97c19cb3f041df84beffa9493df39d6c4f455f0d5035d78916"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2025-12.npz": {
+      "bytes": 341114,
+      "sha256": "a32c21c87cf70b4f30a1b3fe483a4a2be1d82a060f3fc5d67b92d6f86109351b"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2026-01.npz": {
+      "bytes": 215068,
+      "sha256": "39db6e6baccfefacd415ddd844d9b8b87cb7fffc47efb4c94a8a583aa8421761"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2026-02.npz": {
+      "bytes": 308376,
+      "sha256": "d177ad3ef42f0816d0f948c52f7471ae089bad3f39220c847566ccb1f2f5104b"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2026-03.npz": {
+      "bytes": 215472,
+      "sha256": "282bfb56c430f32afd9e82427047a67b954833eae15f18e327762fc05dcf994c"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2026-11.npz": {
+      "bytes": 284557,
+      "sha256": "8bf93722ac900dd125a9183b55732af98bbe898c0875106fffdd85af7d2db699"
+    },
+    "data/exp020/raw/gefs_precipitation_surface_2026-12.npz": {
+      "bytes": 273064,
+      "sha256": "23f017d5f94e1b57251fe4ff255e076b8c3369b898f6388fe0b4bcc372cdc2ff"
+    },
+    "data/exp020/raw/gefs_source.json": {
+      "bytes": 173,
+      "sha256": "0cf56ecb101c05e2d6e8b03f88e6a6023d4c6bacdc087195c3565c0917153d79"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2020-11.npz": {
+      "bytes": 487518,
+      "sha256": "142634aa393f0e242531b8706ef99e854be29a3279f471c3001a7c400e298237"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2020-12.npz": {
+      "bytes": 487344,
+      "sha256": "0443fd2d8f5a29dd12d5483d6fb87afe6cc05e95c6628b0e34a0e4b8d77f92e9"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2021-01.npz": {
+      "bytes": 490872,
+      "sha256": "6f7999166f1019cdedbb0c9a1c77e11f63c593bee79b15d0c451f6204b82896b"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2021-02.npz": {
+      "bytes": 443741,
+      "sha256": "28093acab6fe48c50cf637140659fd644334f9855c3936223578d00664cc2ef0"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2021-03.npz": {
+      "bytes": 507083,
+      "sha256": "0192507155a1af25148f37d1255d2e95344b08683d427518bd294ad1e4df441b"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2021-11.npz": {
+      "bytes": 478562,
+      "sha256": "6e52c65cb5cd03da4778043ee10ddbe7a35119a7c2d6c06d8c0a0bdb8e5d4869"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2021-12.npz": {
+      "bytes": 486989,
+      "sha256": "1d3bbdcdb2828054077875021362ea33137c145247a630196e5bbced937235e9"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2022-01.npz": {
+      "bytes": 498529,
+      "sha256": "5b89faaeb7d92ab4fe6f9afef12241e0a07d44c165b5158a7df7adcb36e4effc"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2022-02.npz": {
+      "bytes": 457416,
+      "sha256": "774d59da17b10f409646db7b4af3375e3cf63029c991df743fe6da94b69068b8"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2022-03.npz": {
+      "bytes": 496159,
+      "sha256": "55efa350364179bc91a393be80ecf2422f0af33039cae2ebce4cb5c3a0076eef"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2022-11.npz": {
+      "bytes": 487580,
+      "sha256": "63a4ce65f8c21e01fc4f61d65a3adf1f76c191d610e67fafab6a95bad6e8df99"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2022-12.npz": {
+      "bytes": 480855,
+      "sha256": "e4fffe83ce9e0d9a547a825c0870e6f36e2941d27d6b8458346bf238383b1ded"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2023-01.npz": {
+      "bytes": 471442,
+      "sha256": "9cdd62475159d3f9be12ec758db7856b5991b2c794fdd75ad7b0c40b5b2ddb42"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2023-02.npz": {
+      "bytes": 433812,
+      "sha256": "4d61ba9167d16c11223f03f736038faecf0972f3a21fd58417546b1017229013"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2023-03.npz": {
+      "bytes": 502378,
+      "sha256": "57136445a0efc6823f6b95ea8a81134c0a92b7bb8fe160ad4f25fbac2a1897e5"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2023-11.npz": {
+      "bytes": 486707,
+      "sha256": "672bb7583ad775e21810336d691d17ab5854adfe5a62ddf6c9fa91ebadb597b5"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2023-12.npz": {
+      "bytes": 515677,
+      "sha256": "fdf4d410854499f2e3d2a478098d9a067c8c52e5fd7a7f86b84d5d692722924a"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2024-01.npz": {
+      "bytes": 492431,
+      "sha256": "97ee90b9145dfdda7a219f33e126b8c4cb2b0b6fbaf823ed3e2a39cf01a55de6"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2024-02.npz": {
+      "bytes": 482112,
+      "sha256": "e098232d91bb3cb1ea8783f8a85df20ee18af9ffde4835d6c8461ad82ef2b63e"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2024-03.npz": {
+      "bytes": 504330,
+      "sha256": "c8fa2581bf62de647260c20cf26068ebe8b8b7ccd12ede8b76259d188c501e89"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2024-11.npz": {
+      "bytes": 501096,
+      "sha256": "f2e3677eb41a0420a1671e1ab183cb3df5ae6e2f033e2cc3561b3ce9430c01d5"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2024-12.npz": {
+      "bytes": 515425,
+      "sha256": "6aa4002dcac644a874bd004db837f7c2f1a3591103689d22956c9ddc97909cea"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2025-01.npz": {
+      "bytes": 474419,
+      "sha256": "c9826e687e2eb3b0921732aeb98f88dc19f48ac05eb7ffd29cb8c636d6af7431"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2025-02.npz": {
+      "bytes": 456030,
+      "sha256": "b40f14bba3d42674350fe3421d878bb2e8654b4b31328fe8dfc3ec00a20d2c90"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2025-03.npz": {
+      "bytes": 501673,
+      "sha256": "8d51c491955751242ebbbafc5fa4eccb155f8683f72e8e84fda87851b9234325"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2025-11.npz": {
+      "bytes": 480258,
+      "sha256": "a94ed246958db166ae0203059dca64f58fdd6bcfa599e9f598479f74460ece1b"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2025-12.npz": {
+      "bytes": 501039,
+      "sha256": "79a2376cbd75114751cdb224b9e4b06746c486bee33f89c0c6786570448dfe40"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2026-01.npz": {
+      "bytes": 516261,
+      "sha256": "92d41fcd852cc72d86d1bc5c56d7f311e75036d23f231bf06f22bdc3f6419d4c"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2026-02.npz": {
+      "bytes": 453897,
+      "sha256": "b2b22b828d4d197de9e05d5a722d5730df9b66e839b72c21b8ffc6e2cd357c44"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2026-03.npz": {
+      "bytes": 453394,
+      "sha256": "26e16e8a1dd6272700ef82dcc87645e452f7e35d88aa8f1c57d713882dc5264e"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2026-11.npz": {
+      "bytes": 484715,
+      "sha256": "69fd19312b0811fdd7cc65264de6887b167b07214067607b1dc7904366e8e2c6"
+    },
+    "data/exp020/raw/gefs_temperature_2m_2026-12.npz": {
+      "bytes": 411798,
+      "sha256": "d8280b34df295c31c25af8f655f8b8c1d56b9851e46f4576f32327918ae234a4"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2020-11.npz": {
+      "bytes": 451187,
+      "sha256": "4c090f1f769a2d74b6e37059d62fa97a8ebda929b0dc8f88c9ba9f1f84722550"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2020-12.npz": {
+      "bytes": 476840,
+      "sha256": "7265d670d5310541263e0b73805621fb659d95f17c97c34e97b765e0970ebdf2"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2021-01.npz": {
+      "bytes": 469059,
+      "sha256": "afe35388f9c3ecc18a9c61a974a5db51e1527d2e2be025325f9c27c02cbf8d9d"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2021-02.npz": {
+      "bytes": 422956,
+      "sha256": "5b7487d4264ce275afd10eecded1b3a66ead025f4d2fb4866d0594fc5a80a000"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2021-03.npz": {
+      "bytes": 467055,
+      "sha256": "248c6038d4ca3df8df717cee046bdfaf7f37f5e72c5528e4fca37429d996dc38"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2021-11.npz": {
+      "bytes": 457023,
+      "sha256": "c32258425fac010edf8b3240a003db4cac50880bad8b7c14d36279fa2345a1b3"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2021-12.npz": {
+      "bytes": 469462,
+      "sha256": "695df8b1f96170193c7307248126a15093913c9189e6ec029f788f2a2f6ff795"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2022-01.npz": {
+      "bytes": 475646,
+      "sha256": "22e402aa105b55c7d533fe5221c3a97756543a638c1bc1efc1f0f260fbacaf7b"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2022-02.npz": {
+      "bytes": 429325,
+      "sha256": "0cb930f9095c65b82cb014403c0a470e514ca93934b00cb0f7cb43c0c86df652"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2022-03.npz": {
+      "bytes": 468522,
+      "sha256": "8d29727b7440b54f093e852d9b95b420fbf73ddc41fa390d6458849921442c36"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2022-11.npz": {
+      "bytes": 458096,
+      "sha256": "3f5e509ec1443f558263df8496ee5d3fbef5e3a8001c319fa94daaf90edae630"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2022-12.npz": {
+      "bytes": 473841,
+      "sha256": "7490a1bd2bd1190d9c35fc8669622324a65ebf24df87c1203fddb32d68f31784"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2023-01.npz": {
+      "bytes": 469274,
+      "sha256": "576fc140b5c2c5937b4ace3272939f6d4a7309ec793e4a817988ab0c7ecd5fc3"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2023-02.npz": {
+      "bytes": 428028,
+      "sha256": "7f0cb7b81eb95ef5de6599877cb352dab461e64b9a1e6791adb3691a14f58722"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2023-03.npz": {
+      "bytes": 466375,
+      "sha256": "036055fdc601ac05e26d2f24fdd0fe4a447d878be529a83c01b0d310a03b4d3b"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2023-11.npz": {
+      "bytes": 453297,
+      "sha256": "d6ed101c9eef207a8cabbc7d5e030e3160f6f2bb14feba8e4b676f191f5d721f"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2023-12.npz": {
+      "bytes": 464158,
+      "sha256": "3fb317ee44ae22f08deea572365198965db971d6b5ba463f026637bc48b2b254"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2024-01.npz": {
+      "bytes": 468039,
+      "sha256": "c86a658ed417d3015b500eb7ba7bd133e328bc7142a4e02fe80a56597205ec87"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2024-02.npz": {
+      "bytes": 438511,
+      "sha256": "d75985867163cc3331afae40db8cf5911b90290bc6be58ac43da4a16d52ad55e"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2024-03.npz": {
+      "bytes": 468236,
+      "sha256": "5b2ae1719b6721918b908dd331aad6883c186e11f2f364d9c30d87aabd535d38"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2024-11.npz": {
+      "bytes": 454828,
+      "sha256": "2744538e3a82e4f981b4df1ef2d3bb7cec4e34c2aecf694b49d8ca6aa7f8514b"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2024-12.npz": {
+      "bytes": 473599,
+      "sha256": "9f16788e40f68ea50e680444c2524fbcdf6437b67630bfcd801c2f008986f3f9"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2025-01.npz": {
+      "bytes": 475543,
+      "sha256": "f041826ff6dd8f80751fc0c37bf9d07f28f663dcb3d46d0bbfd4a612d2ffb3fb"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2025-02.npz": {
+      "bytes": 428104,
+      "sha256": "11e252927532671465ef0308e1c4027b394e22450c80d4f53481a42b463aaf6a"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2025-03.npz": {
+      "bytes": 468195,
+      "sha256": "0893a7d11db6b1062d8fb2a06bc441f1331e3d17160885bbde80a1e2d113fbd5"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2025-11.npz": {
+      "bytes": 456443,
+      "sha256": "3631ab3aa61a15499c4b3186ea9d2ff97a53e0f8c44c4af823cc24db5d098aa9"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2025-12.npz": {
+      "bytes": 477551,
+      "sha256": "443f773cee841015b54a6ac1112f4234f9e374e82fe94d8c738bb05ec28d4588"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2026-01.npz": {
+      "bytes": 478390,
+      "sha256": "25b7df6c60f7a68bc9978ce2a5424a7955a54f7930691180ef5e0bf3ddc8f9e5"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2026-02.npz": {
+      "bytes": 427009,
+      "sha256": "d1c68b8abd218d1826f7b28d443a037a30822290704b7cc044c3ed9e8c45886f"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2026-03.npz": {
+      "bytes": 465641,
+      "sha256": "bc19389b9ae9e80a57b7701a566c9469456a1bdacd1245bdeda1274a0dfd7c8b"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2026-11.npz": {
+      "bytes": 450752,
+      "sha256": "b27abadeba67c4025e2fc98ae4026e6918b7821fadba09db91189621ca0f6929"
+    },
+    "data/exp020/raw/gefs_wind_u_100m_2026-12.npz": {
+      "bytes": 397765,
+      "sha256": "69d62563937844e9b8bc9f071af6cdf206b43c9b18140ce22fe087a00e1d2746"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2020-11.npz": {
+      "bytes": 298057,
+      "sha256": "0fbe854b54e243e07d0d9e6f9f9539df430d543a447a4f2eec734ac75eb1d7b6"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2020-12.npz": {
+      "bytes": 377106,
+      "sha256": "55131fdcb9b7f3f78047c9770c9cbcf3bc1ee63e2fc2438f89156bd6c1d06105"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2021-01.npz": {
+      "bytes": 388020,
+      "sha256": "197554248d67c736b17d3b50c1caf8598609f4f2cdcb7330573a89f992ae43b4"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2021-02.npz": {
+      "bytes": 434679,
+      "sha256": "4acbdd2a257dd0be88b457848a55dbc2b1de077ece42010e760cf5a52bbc401e"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2021-03.npz": {
+      "bytes": 344896,
+      "sha256": "f7c9fce7da1aa513100155497cd2b22beb50bf30045ebf3ce5b29bd431a90e5b"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2021-11.npz": {
+      "bytes": 258260,
+      "sha256": "2120c2f72227e9f1126f2ee8a79264d98bd0c63f6691244cce1511173a282bf2"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2021-12.npz": {
+      "bytes": 518570,
+      "sha256": "88f9110c3da4d1faeb83d5d480e9fb9c4eb4832afa609664af0608f5e03ac1d8"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2022-01.npz": {
+      "bytes": 278813,
+      "sha256": "37f8d6c60fd560ebcd513725cbcc390eda3c2505187075c8693249e190e2e06f"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2022-02.npz": {
+      "bytes": 273752,
+      "sha256": "dd1a33c51846d2f557d27a049dc0e5d9eb442061436b02d4a5b38c3d0f0eca86"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2022-03.npz": {
+      "bytes": 363392,
+      "sha256": "bdee773a73166a5f70f3dbca216da0a68b8525baaf670a9008eacd8c533f7672"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2022-11.npz": {
+      "bytes": 376067,
+      "sha256": "86bd4e8bee58417568db09ee9f619404ec032e462f7bf959dd40a0ebefe8bb9f"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2022-12.npz": {
+      "bytes": 522681,
+      "sha256": "8cf6816611c4593d73ed39c4bcbd2b76f89709c918b81b7814d552ed55a0fe22"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2023-01.npz": {
+      "bytes": 504165,
+      "sha256": "68e26a2ce312e849f7dc8888a042d24205955a4b6127d3d83bf318b56eeed24f"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2023-02.npz": {
+      "bytes": 425130,
+      "sha256": "e6e10657cce812e353f8337f7e59cd5eb213570751d25e1dd6481decb5322ae5"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2023-03.npz": {
+      "bytes": 563259,
+      "sha256": "0878ea8a322b019fecaef02008ec773a66f961f8b3d7fd3a1f69b7d9d8fa9195"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2023-11.npz": {
+      "bytes": 313934,
+      "sha256": "667a345dd6a005d4d8e41d8309991b75c1ba9fc8c93e715cc619867f6f3b06e7"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2023-12.npz": {
+      "bytes": 297047,
+      "sha256": "b18e02bcb0c6575204ca22fe265244bf0c0ccfc43bc6cc025d6518340e79d3d7"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2024-01.npz": {
+      "bytes": 515969,
+      "sha256": "31be8bfb2e6bc2d3a1f0dcef8f738d9d8e7055556afe851449c8d602019b310a"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2024-02.npz": {
+      "bytes": 488343,
+      "sha256": "b34994b3d0c3c8c39fca9a13aa985ae087be60a9d597dce632af23e0d2ed5b1b"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2024-03.npz": {
+      "bytes": 478746,
+      "sha256": "f34f3765669e912fcf4365e98034264b0db33152a9419fde80f1cd31dbdeb995"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2024-11.npz": {
+      "bytes": 296898,
+      "sha256": "2a70eb73e2c3d8aade53002cacac6a75b2d4faa5d9e0be939b021055add9b4a1"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2024-12.npz": {
+      "bytes": 332358,
+      "sha256": "b41a86bd7bcbe594be76fdb85db909bc3b5ac4ed9a731791244780b89f170024"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2025-01.npz": {
+      "bytes": 319268,
+      "sha256": "8d32433d2010490aae1e1028726ad09b986da80f64a2282b3dde28d2e4a26c46"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2025-02.npz": {
+      "bytes": 371456,
+      "sha256": "3fbeb567fa88810faa90fe9209e74605a6ee7b66ec1e285d498a8b303c3ca791"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2025-03.npz": {
+      "bytes": 469810,
+      "sha256": "7a7aa96d6b231cdf147ad555bc24e4d8ff5963c85430ab67c668fc1d48a2dc40"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2025-11.npz": {
+      "bytes": 338101,
+      "sha256": "d56e6e3759ec93235c75e5954fb1e2e245011726185cc0ff2f300b7c5bba1bf1"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2025-12.npz": {
+      "bytes": 410702,
+      "sha256": "4e40ca182c94f91fdc0b81a2055a74b5e63e6ffb7177ba259e0fef71f0108424"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2026-01.npz": {
+      "bytes": 221477,
+      "sha256": "db3635088d30ebf7d28964d1efd9979d70204e98e91e407546f7e6d9ec16a75d"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2026-02.npz": {
+      "bytes": 398464,
+      "sha256": "87e1bfa6bfdb326db57ca52df8dd3763a77368c77c0f077af4e1dd47dc4b0c55"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2026-03.npz": {
+      "bytes": 269524,
+      "sha256": "3cdd870d4df241613e7c5dae232910e1aa3b669d21bc494ae79d4239371f73d9"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2026-11.npz": {
+      "bytes": 201205,
+      "sha256": "74ab4f8110ce1ff7d85827fa88fe4f48c6fe8f06f95894e5981d41da4e5f4803"
+    },
+    "data/exp020/raw/ifs_precipitation_surface_2026-12.npz": {
+      "bytes": 161747,
+      "sha256": "6d2c711ab7425ab61a0520f5f71074d05220193df829bfa7e64ee5849fde0a38"
+    },
+    "data/exp020/raw/ifs_source.json": {
+      "bytes": 193,
+      "sha256": "b3684eeab7c8b352fd2226b36b3595e8f3965bb4b0dacfedbea0b44ae515463a"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2020-11.npz": {
+      "bytes": 941418,
+      "sha256": "a83cce0f272877103b777b6b9b0dafb4f6e198bff29840dd0853993aaf902bb9"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2020-12.npz": {
+      "bytes": 917920,
+      "sha256": "244612de261b0e953d36ceb44092e0854085e6a732b8978632c4a60513fc1a6f"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2021-01.npz": {
+      "bytes": 927323,
+      "sha256": "6822320c36994730fca3da873f47ae0980736f18f88c0a3d07e57355bfad5976"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2021-02.npz": {
+      "bytes": 834125,
+      "sha256": "e3d185304edc5060fce0ea14c3fcd4943587adacdeccc3ceb6a066ee69a354f2"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2021-03.npz": {
+      "bytes": 982407,
+      "sha256": "b64fee5e3939f1069465c3abc3a8cb90fba6ee6dbce3278312def341af3419e2"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2021-11.npz": {
+      "bytes": 965180,
+      "sha256": "162b62e330b5485c4d29a38bf0862dbed783177a29fba1463fc6b424109a8dab"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2021-12.npz": {
+      "bytes": 941015,
+      "sha256": "4a44dbeee4f78d7f2c9b6667cb7502153215ad6dbb31acf1ce5cdd0f62b0ccdc"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2022-01.npz": {
+      "bytes": 922673,
+      "sha256": "7244cb1eb3cc9282faf8fe580062d6ee805048591d9a6a700ccb3ba9867dbdb5"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2022-02.npz": {
+      "bytes": 851827,
+      "sha256": "6830d5fad74c586e4bdd8c7f368991d895f0c532c632b51b3020747d9f89cbfb"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2022-03.npz": {
+      "bytes": 985158,
+      "sha256": "93debc921f13af94245aacafdacef4e1432f5e5cca70bc292724f7324c0589a5"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2022-11.npz": {
+      "bytes": 921795,
+      "sha256": "eb998034aa536f42d2fbb1466e8d69829d728273b882a11aa8693f3c9a51cac9"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2022-12.npz": {
+      "bytes": 924452,
+      "sha256": "f24fc6a6de45a97f2c5cd9276af1cff070ecc01e4e237ccfb818d898418d9145"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2023-01.npz": {
+      "bytes": 890639,
+      "sha256": "490abceebc9feca8a5bcdf03f19686f5ae0905ecc1fd755afa4682777e25a43e"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2023-02.npz": {
+      "bytes": 802823,
+      "sha256": "c5cdc1d742b415edaf35079d74408c8af2773b60a0c8cb7a3a5ce4e9667aa1f5"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2023-03.npz": {
+      "bytes": 951372,
+      "sha256": "5fbb1873626db9eff3475046e44ece9b97e20e943b766f9f43ad563231bde2b5"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2023-11.npz": {
+      "bytes": 958468,
+      "sha256": "9aaa88da51a566e678f813484dcd5486d2b3f2b4ae2c47217a12e649ff1b4329"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2023-12.npz": {
+      "bytes": 983988,
+      "sha256": "24b322f68b3b1461dd5e5eb91a30e94e0cc06b4131eb23ce20877ec3241f8035"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2024-01.npz": {
+      "bytes": 970521,
+      "sha256": "e1262680e43fe8d55c96fa6d453926833cc327063cf8ed6f77ebffff0e2c7506"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2024-02.npz": {
+      "bytes": 923205,
+      "sha256": "4018c3f424251d87d5a79b2621918a5099b85504031e4f1a383684ee3da41f03"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2024-03.npz": {
+      "bytes": 1000334,
+      "sha256": "780ca1e1818555951e06f869716f00a8db7305efa92a70e4900befd0e309b9ef"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2024-11.npz": {
+      "bytes": 955533,
+      "sha256": "ddaef9ff5cc6650a52b3ed0c7475dd13ca022a4bcc67a29c7c117d50636f83da"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2024-12.npz": {
+      "bytes": 985070,
+      "sha256": "85d878552619d32d1c1084388f9e143b5bf27899a6df0f23b007b34c0af083cb"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2025-01.npz": {
+      "bytes": 943281,
+      "sha256": "6696d43b6f40578b94b4a6433ba3959ca30db702d19f87e74c50226deb0fc8a2"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2025-02.npz": {
+      "bytes": 885334,
+      "sha256": "45d4223851dbf1a894a805ecbdd216944ccc9e43207effa8a8e8c2d2f8f996fd"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2025-03.npz": {
+      "bytes": 996991,
+      "sha256": "1f0c4469f63555d34b0af569820ed547c655f8a9b8a61b93aa23f2a6920efe47"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2025-11.npz": {
+      "bytes": 956120,
+      "sha256": "87bebd50fa91cbc4473c85edb16b70e0779ea97abaebebec995ef1240d776e60"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2025-12.npz": {
+      "bytes": 992470,
+      "sha256": "e5a6e8d4f8962807965404671f696e069578a2efa992a3dd51a8147a01cbb5be"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2026-01.npz": {
+      "bytes": 981661,
+      "sha256": "2dea4ef90d3b881e2f710e157e65e7a9290ba79ad65929e6e92b160f0a564aee"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2026-02.npz": {
+      "bytes": 896865,
+      "sha256": "988b08b624926925c8e1c71e42438bb03210f60fdabe1df5b00235e97f6489b2"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2026-03.npz": {
+      "bytes": 963734,
+      "sha256": "816455d8583de56f4b133795f1f414d3278656e3826a79b60862ad8b34fec905"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2026-11.npz": {
+      "bytes": 900586,
+      "sha256": "230f4bd54d3fa40350d5cb73f9f5fa5a8a3e0342fddf97343d1e4a73b1ec9bfc"
+    },
+    "data/exp020/raw/ifs_temperature_2m_2026-12.npz": {
+      "bytes": 766502,
+      "sha256": "ef39d55f21a018d71af35c8bb0f9e557fb16bc80e35ca228f8c756daf3c3da20"
+    },
+    "data/exp020/raw/nbm_sbdu1.json": {
+      "bytes": 5730464,
+      "sha256": "700a9e2604a733b1c9af31d2c95f58cd62df1a2d99de7e5dd97528c21951993c"
+    },
+    "data/exp020/raw/snotel_daily.json": {
+      "bytes": 3071305,
+      "sha256": "bdcf62a32a87e73833c5bd362e2843e674a4feffc959f76bb2769e7e994392b3"
+    },
+    "data/exp020/raw/snotel_hourly_2021.json": {
+      "bytes": 239112,
+      "sha256": "cb9bf23dc1d1ab7e3eb9594393eb6673ee99113ab331d8bf429f84f708028b36"
+    },
+    "data/exp020/raw/snotel_hourly_2022.json": {
+      "bytes": 240283,
+      "sha256": "8c8c36aeb83ddbabe722bfc7b94c7720749902392bc88f26f6be3908f232fc4e"
+    },
+    "data/exp020/raw/snotel_hourly_2023.json": {
+      "bytes": 240243,
+      "sha256": "298345c917ec6dd8d69cfdd2d2b2722934dd00cea8714cc714821480cb45cab6"
+    },
+    "data/exp020/raw/snotel_hourly_2024.json": {
+      "bytes": 243436,
+      "sha256": "6c8ebb86dd479b32f1a5ede680be07b04fb15cf57bae9fb72a1af5684d7fe92c"
+    },
+    "data/exp020/raw/snotel_hourly_2025.json": {
+      "bytes": 295927,
+      "sha256": "b7ed901cdd7e4d84b3bbf4bb0d7f2e7082aa03954e9acd0e7ee69fd7e48263cb"
+    },
+    "data/exp020/raw/snotel_hourly_2026.json": {
+      "bytes": 296145,
+      "sha256": "bd66520f86d35d37e3febd029224886f1b2caf59d1391f4fd97c3c94fa7841e7"
+    },
+    "data/exp020/raw/snotel_hourly_2027.json": {
+      "bytes": 94116,
+      "sha256": "4d7374a1fb7fd7cc63a9e69dff498f973f69cf3f65b933252a1a15c79ad8da47"
+    }
+  }
+}

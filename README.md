@@ -10,6 +10,16 @@ assumptions, and the planned validation.
 See the [research directory](research/README.md) for tool setup, the data
 dictionary, citations, and the hypothesis, method, and experiment records.
 
+The first completed study is [EXP-001](research/experiments/EXP-001.md). It
+evaluates the standalone Powder Buoy and a six-station Pacific network on
+four reserved winters. [EXP-002](research/experiments/EXP-002.md) is an independent
+study of the same questions, and the [comparison](research/experiments/phase-1-comparison.md)
+puts both side by side.
+
+The [corrected Phase 1 replay](research/experiments/EXP-004.md) verifies
+Snowbird's accumulation clock. The [Phase 2 forecast pilot](research/experiments/EXP-003.md)
+compares archived GEFS forecasts with and without buoy observations.
+
 Run either script from the repository root. Each script creates `data/` as needed.
 
 ```sh

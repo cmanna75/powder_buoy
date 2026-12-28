@@ -1,0 +1,38 @@
+{
+  "frozen_at_utc": "2026-12-27T18:21:54.613559+00:00",
+  "pop_threshold_m": 1.6708333333333334,
+  "selected_lag": 21,
+  "penalties": {
+    "pop": 30.0,
+    "wave": 30.0,
+    "rich": 30.0,
+    "netwave": 3.0,
+    "netfull": 3.0,
+    "local": 0.1,
+    "netlocal": 3.0
+  },
+  "dev_rd_at_selected": 0.08597588769342396,
+  "dev_p_scan_at_selected": 0.37596240375962403,
+  "sha256": {
+    "research/experiments/EXP-002-design.md": "846c07db7675c1f9d0d481ce3c94306905cdb7e366422837c074cbea46474f78",
+    "src/exp002/__init__.py": "9e7caac9733c7e8ca6279c6c336dcdf91dd384b519212290e044984064268016",
+    "src/exp002/association.py": "ac0e0a1e7e92c65c26faa3b4c0a0dce12cf461e6af5cde2306bc2c0c50c27593",
+    "src/exp002/data.py": "cfbb7964e2b783ae8b28bfc2a3642f1f04a7bbfd14f8fd0163bcde830f8b4c8a",
+    "src/exp002/forecast.py": "e97a5b8566cea0ef4786fc6192a5488521cb23b39e7b277bf927cd0bb40d43b1",
+    "src/exp002/run.py": "494dcd5de0b6543bf17e6ba1cb70debd220e7ae43a9a9dd57a2231e7780f4f45",
+    "data/exp002/raw/noaa_46001_pre2007.csv": "763205fce803245f6024a822a1742d3c3f37a518c9345a78c1f020fd5892d2f9",
+    "data/exp002/raw/noaa_46005_pre2007.csv": "29f699b5606b32a95c49944e3ee945e1275fced3c22ce59332a7318e66ecb3e6",
+    "data/exp002/raw/noaa_46050_pre2007.csv": "0ae55752bbe4ccdf25596e3b240943894a59e9cf4c88806927e942950bca15b8",
+    "data/exp002/raw/noaa_46059_pre2007.csv": "86f9bd0406557c7f7d8eba8e4e3b1e39e6f066c487a27eed47e5602e0202ae95",
+    "data/exp002/raw/noaa_51001_pre2007.csv": "36ecc78808351751f4122c2406f0ce5f59387c715951f82bd4e1c5648fc43f10",
+    "data/exp002/raw/snowbird_hourly_check.json": "b7c9bb0c8ac8821b49f857b84aefff7553df451806f74e26880144cc661dea17",
+    "data/exp002/raw/snowbird_pre2007.json": "fadb0071aa87fa9b7ca481c20d74fdefd42e250aac5c58a875de1ce6670f3bbe",
+    "data/phase1/raw/2026-12-27/noaa_51001.csv": "5e7952ead4b3c26f81c8130fc9325d0f6e1be49ba76e3f75c7de7993148945dc",
+    "data/phase1/raw/2026-12-27/noaa_51101.csv": "086bea62cd1356ad4a43963cfa5406e36fc54db086d4c84d87a6005d9852ccc1",
+    "data/phase1/raw/2026-12-27/noaa_46001.csv": "d601056396e7d4519de91a11c504a67fc091771cd187c9a0c81f1b061ce3fbc6",
+    "data/phase1/raw/2026-12-27/noaa_46005.csv": "c47c5d19ac6f0a4e7c013b1d45241534371bc51acba2d9f8d9e0745b4bb1abb1",
+    "data/phase1/raw/2026-12-27/noaa_46050.csv": "6222c1d239f30069c6a1eec557656aff98a1637334596e48870f9d50dede46c6",
+    "data/phase1/raw/2026-12-27/noaa_46059.csv": "28f69b27929f9796c446979c15610d7406dc667fe06ed484a04e51441f28c70f",
+    "data/phase1/raw/2026-12-27/snowbird.json": "e65b3113422ccc8a25d0814bf680fc414b05efe9d4cec5b6b888efffdfc4bbec"
+  }
+}

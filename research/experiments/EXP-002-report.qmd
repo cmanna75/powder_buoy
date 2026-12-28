@@ -1,0 +1,73 @@
+---
+title: "EXP-002 — Independent test of the Powder Buoy"
+bibliography: ../references.bib
+format:
+  html:
+    embed-resources: true
+    toc: true
+jupyter: python3
+execute:
+  daemon: false
+  echo: false
+---
+
+This report reads the saved outputs of EXP-002. A storm is at least 0.25 inches of liquid-equivalent precipitation in 48 hours at Snowbird [@nrcsSnowbird]. A pop is a rise in significant wave height of at least 1.67 m from its three-day low [@ndbcWaveCalc]. The [record](EXP-002.md) gives the conclusions and limits.
+
+```{python}
+import json
+from pathlib import Path
+
+import pandas as pd
+from IPython.display import Image, Markdown, display
+
+root = Path("../../data/exp002")
+hit = json.loads((root / "confirm_summary.json").read_text())["hit_rate_days_11_17"]
+display(Markdown(
+    f"**{hit['pop_rate']:.0%}** of {hit['n_pops']:.0f} pops were followed by a storm in days 11–17, "
+    f"compared with **{hit['control_rate']:.0%}** of similar days without a pop."
+))
+```
+
+## Do storms follow a pop?
+
+```{python}
+display(Image(root / "figures/lag.png"))
+pd.read_csv(root / "confirm_association.csv").round(3)
+```
+
+Change in storm probability after a pop, by days until the 48-hour window starts. The grey band is the middle 95% of results when buoy and snow winters are randomly paired, for one lag at a time. With 31 lags, one or two points outside it are expected by chance. The table's effects are probabilities, except the last row, which is in inches.
+
+## Do buoys improve the forecast?
+
+```{python}
+display(Image(root / "figures/skill.png"))
+pd.read_csv(root / "confirm_primary_forecast.csv").round(5)
+```
+
+Skill on winters 2010–2026, each predicted from earlier winters only. Zero means no better than the seasonal average. Table intervals are 98.75%, allowing for four primary comparisons.
+
+## Scores by lead band
+
+```{python}
+pd.read_csv(root / "confirm_scores.csv").round(3)
+```
+
+## Calibration
+
+```{python}
+pd.read_csv(root / "confirm_reliability.csv").query("band in ['0-3', '12-15']").round(3)
+```
+
+## Positive control and sensitivity
+
+The same test on Oregon buoy `46050` finds the expected short-lag signal.
+
+```{python}
+display(pd.read_csv(root / "confirm_positive_control.csv").head(6).round(3))
+pd.read_csv(root / "confirm_sensitivity.csv").round(3)
+```
+
+## References
+
+::: {#refs}
+:::

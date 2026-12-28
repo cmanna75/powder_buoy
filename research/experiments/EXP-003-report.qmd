@@ -1,0 +1,89 @@
+---
+title: "EXP-003 — A calibrated Snowbird forecast"
+subtitle: "GEFS, local atmospheric predictors, and Pacific buoys"
+bibliography: ../references.bib
+format:
+  html:
+    embed-resources: true
+    toc: true
+jupyter: python3
+execute:
+  daemon: false
+  echo: false
+---
+
+The forecast target is at least 0.25 inches of liquid-equivalent precipitation in 48 hours at Snowbird. Forecasts are generated from the archived 00 UTC GEFS initialization and checked against the corrected daily SNOTEL gauge intervals [@noaaGefsDynamical; @nrcsSnowbird].
+
+## Reserved forecast performance
+
+The models were fitted on winters ending 2021–2024. The two score winters ended in 2025 and 2026. These winters were previously used for other project research. The comparison is retrospective.
+
+```{python}
+from pathlib import Path
+import matplotlib.pyplot as plt
+import pandas as pd
+from IPython.display import HTML, display
+
+root = Path("../../data/phase2")
+scores = pd.read_csv(root / "verification" / "reserved_skill.csv")
+overall = scores[scores.lead_days.eq("0–3")]
+fields = ["model", "reference", "cases", "brier", "delta", "ci_low", "ci_high"]
+display(HTML(overall[fields].to_html(index=False, float_format=lambda value: f"{value:.4f}")))
+```
+
+Each row uses matched dates. Positive Brier differences favor the new forecast [@gneitingRaftery2007]. Days 0–3 are averaged within each day before calculating the overall difference and uncertainty.
+
+```{python}
+fig, ax = plt.subplots(figsize=(7.4, 4.1))
+plot_models = ["gefs_raw", "gefs_calibrated", "weather", "weather_oregon", "weather_west", "weather_network"]
+for model in plot_models:
+    data = scores[scores.model.eq(model) & scores.lead_days.ne("0–3")]
+    ax.plot(data.lead_days.astype(int), data.brier, marker="o", label=model)
+ax.set(xlabel="Lead to the start of the 48-hour window (days)", ylabel="Brier score",
+       xticks=[0, 1, 2, 3], title="Reserved winters · lower Brier is better")
+ax.legend(fontsize=8)
+fig.tight_layout()
+plt.show()
+```
+
+## A smaller buoy correction
+
+A follow-up fits a strongly regularized buoy adjustment on the log odds of the calibrated forecast. This sensitivity was designed after looking at the unrestricted models. Its reserved-period estimate is small and uncertain.
+
+```{python}
+extra = pd.read_csv(root / "sensitivity" / "anchored_skill.csv")
+display(HTML(extra[extra.lead_days.eq("0–3")][fields].to_html(index=False, float_format=lambda value: f"{value:.4f}")))
+```
+
+## Local gauge follow-up
+
+A separate exploratory run adds one-day and three-day Snowbird precipitation totals available under a 24-hour delay. Its overall gain is small and remains uncertain. Adding West Coast buoy measurements to the local model reduced skill.
+
+```{python}
+gauge_file = root / "gauge" / "skill.csv"
+if gauge_file.is_file():
+    gauge = pd.read_csv(gauge_file)
+    gauge_fields = ["model", "reference", "cases", "brier", "delta", "ci_low", "ci_high"]
+    display(HTML(gauge[gauge.lead_days.eq("0–3")][gauge_fields].to_html(
+        index=False, float_format=lambda value: f"{value:.4f}"
+    )))
+```
+
+## Example issue
+
+This is a dated experimental forecast. The percentages are storm-event probabilities. The issue metadata and buoy availability are retained in the generated CSV.
+
+```{python}
+forecasts = sorted(root.glob("forecast_????-??-??.csv"))
+if forecasts:
+    forecast_file = forecasts[-1]
+    forecast = pd.read_csv(forecast_file)
+    fields = ["lead_days", "verification_window_start_utc", "verification_window_end_utc",
+              "gefs_raw", "gefs_calibrated", "weather_west", "west_available_sites"]
+    display(HTML(forecast[fields].to_html(index=False, float_format=lambda value: f"{value:.0%}")))
+```
+
+## References
+
+::: {#refs}
+:::

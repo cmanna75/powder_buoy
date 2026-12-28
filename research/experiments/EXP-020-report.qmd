@@ -1,0 +1,74 @@
+---
+title: "EXP-020 — Weather models, buoys and Snowbird storms"
+bibliography: [../references.bib, ../references-exp020.bib]
+format:
+  html:
+    embed-resources: true
+    toc: true
+jupyter: python3
+execute:
+  daemon: false
+  echo: false
+---
+
+This report reads the saved outputs of EXP-020. A storm is at least 0.25 inches of liquid in 48 hours at Snowbird [@nrcsSnowbird]. Forecasts blend the GEFS and ECMWF ensembles and are calibrated to the gauge [@messner2014censored; @messner2014spread]. Scores cover winters 2024 to 2026 and 2027 through 26 December, each predicted from earlier winters. The [record](EXP-020.md) gives the conclusions and limits.
+
+```{python}
+from pathlib import Path
+
+import pandas as pd
+from IPython.display import Image, display
+
+root = Path("../../data/exp020")
+```
+
+## How far ahead can storms be forecast?
+
+```{python}
+display(Image(root / "figures/skill.png"))
+```
+
+Improvement in Brier score over climatology [@gneitingRaftery2007]. Bands are 95% intervals from resampling two-week blocks. The planned test covered days 1 to 12.
+
+## Do the buoys add anything?
+
+```{python}
+t = pd.read_csv(root / "test2_buoys.csv")
+for c in ("gain", "low", "high"):
+    t[f"{c} (%)"] = (100 * t[c] / t.reference).round(2)
+t[["band", "index", "gain (%)", "low (%)", "high (%)", "p_one_sided", "p_holm"]].round(3)
+```
+
+Change in CRPS when a buoy index joins the weather models. Positive values would favour the buoys.
+
+## Can the percentages be trusted?
+
+```{python}
+display(Image(root / "figures/reliability.png"))
+```
+
+Points on the diagonal mean that storms happened as often as forecast. Groups with fewer than 20 cases are hidden.
+
+## Comparison with NOAA's NBM
+
+```{python}
+n = pd.read_csv(root / "nbm_by_lead.csv")
+n[["k", "pin_clim", "pin_nbm", "pin_best", "mae_nbm", "mae_best"]].round(3)
+```
+
+Quantile loss (`pin`) and median error (`mae`) in inches for 24-hour totals. Lower is better.
+
+## Temperature and new snow
+
+```{python}
+display(pd.read_csv(root / "temperature.csv").round(2))
+display(pd.read_csv(root / "new_snow.csv").round(2))
+```
+
+Mean absolute error in °F for daily temperature, then in inches for 24-hour snow-depth gain. Columns ending in `_6in` cover days with at least 6 inches.
+
+## Forecast issued 27 December 2026
+
+```{python}
+pd.read_csv(root / "live/2026-12-27.csv").dropna().drop(columns="issued")
+```

@@ -1,6 +1,6 @@
 # Scientific review guide
 
-Wasatch Wave Watch asks whether Pacific buoy observations help forecast liquid-equivalent precipitation in Utah's Wasatch Mountains. The first study starts with NOAA buoy `51101` and Snowbird SNOTEL, then asks what a wider Pacific buoy network adds. The repository currently fetches observations. The methods below are a draft for review before analysis, and there are no model results to review yet.
+Wasatch Wave Watch asks whether Pacific buoy observations help forecast liquid-equivalent precipitation in Utah's Wasatch Mountains. The first study starts with NOAA buoy `51101` and Snowbird SNOTEL, then asks what a wider Pacific buoy network adds. [EXP-001](../research/experiments/EXP-001.md) records the completed first study, including its development and reserved-winter results, design, and archived sources.
 
 ## Where to start
 
@@ -10,6 +10,7 @@ Wasatch Wave Watch asks whether Pacific buoy observations help forecast liquid-e
 | What a buoy pop or a Snowbird storm means | [From source records to a storm label](scientific_protocol.md#from-source-records-to-a-storm-label) |
 | How a lag is discovered and checked | [Lag analysis and uncertainty](scientific_protocol.md#lag-analysis-and-uncertainty) |
 | How forecast improvement is measured | [Forecast validation](scientific_protocol.md#forecast-validation) |
+| What happened in the first experiment | [EXP-001 results](../research/experiments/EXP-001.md) |
 | Where to find identifiers, variables, and citations | [Research records](../research/README.md) |
 | How the broader project fits together | [Project roadmap](research_plan.md) |
 
